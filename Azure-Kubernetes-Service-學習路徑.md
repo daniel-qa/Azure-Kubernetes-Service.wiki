@@ -11,5 +11,4 @@ https://docs.microsoft.com/zh-tw/azure/architecture/reference-architectures/cont
 
 
 # 參考
-* Kubernetes 簡介
-https://docs.microsoft.com/zh-tw/learn/modules/intro-to-kubernetes/
+* Kubernetes 簡介: https://docs.microsoft.com/zh-tw/learn/modules/intro-to-kubernetes/
