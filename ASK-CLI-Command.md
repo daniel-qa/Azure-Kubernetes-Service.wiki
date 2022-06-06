@@ -7,6 +7,8 @@ kubectl get nodes
 kubectl describe nodes my-node
 kubectl describe pods my-pod
 
+kubectl describe pods azure-vote-back
+
 ```
 
 # 刪除相關
