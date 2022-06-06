@@ -1,8 +1,13 @@
+
 # 查詢相關
+```
+kubectl get nodes  
 
-* 取得 node 資訊  
-＄kubectl get nodes  
+#Describe commands with verbose output
+kubectl describe nodes my-node
+kubectl describe pods my-pod
 
+```
 
 # 刪除相關
 
