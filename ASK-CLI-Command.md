@@ -11,6 +11,9 @@ kubectl describe pods azure-vote-back
 
 ```
 
+# 部署相關
+kubectl apply -f azure-vote.yaml
+
 # 刪除相關
 
 $ az aks delete --resource-group myResourceGroup --name myAKSCluster --yes --no-wait
