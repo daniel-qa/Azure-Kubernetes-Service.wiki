@@ -3,7 +3,7 @@
 ```
 kubectl get nodes  
 
-#Describe commands with verbose output
+# Describe commands with verbose output
 kubectl describe nodes my-node
 kubectl describe pods my-pod
 
