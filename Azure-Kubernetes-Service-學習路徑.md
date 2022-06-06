@@ -7,3 +7,9 @@ https://docs.microsoft.com/zh-tw/azure/architecture/reference-architectures/cont
 * 開發應用
 
 * 概念
+
+
+
+* 參考
+Kubernetes 簡介
+https://docs.microsoft.com/zh-tw/learn/modules/intro-to-kubernetes/
