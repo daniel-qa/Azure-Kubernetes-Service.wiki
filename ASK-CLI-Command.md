@@ -1,6 +1,14 @@
-# 取得登入狀態
-```
-az account list-locations
+# 透過 Azure CLI 協助安裝。
+``
+az aks install-cli
+有了 kubectl，接著要讓它可以連上 AKS 創建的 K8s Cluster。這裡要利用 Azure CLI 來幫我們取得 credentials。
+
+az aks get-credentials --resource-group tryAKS --name tryAKSCluster
+上面的指令如果能順利執行，在你的 .kube/config 應該會出現很多與 K8s Cluster 相關的資訊。
+
+接著驗證一下是否真的順利連上，讓我們試著查看 K8s 的 Nodes 資訊。
+
+kubectl get nodes
 ```
 
 # 查詢相關
