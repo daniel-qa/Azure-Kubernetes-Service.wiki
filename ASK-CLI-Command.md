@@ -1,3 +1,7 @@
+# 取得登入狀態
+```
+az account list-locations
+```
 
 # 查詢相關
 ```
