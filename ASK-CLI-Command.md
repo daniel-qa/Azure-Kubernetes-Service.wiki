@@ -17,6 +17,12 @@ kubectl get nodes
 az account list
 ```
 
+# 設定您慣用的訂用帳戶：
+
+```
+az account set --subscription 'my-subscription-name'
+```
+
 
 
 kubectl config current-context
