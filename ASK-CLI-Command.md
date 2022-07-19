@@ -15,6 +15,14 @@ kubectl get nodes
 # 檢查目前前 Cluster
 
 ```
+# 檢查目前的用戶
+
+```
+az account list
+```
+
+
+
 kubectl config current-context
 ```
 # 查詢相關
