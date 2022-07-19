@@ -1,4 +1,4 @@
-手動調整 Pod
+# 手動調整 Pod
 
 (https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#get) 命令，如下所示：
 
@@ -12,5 +12,12 @@ kubectl get pods
 
 ```
 kubectl scale --replicas=5 deployment/azure-vote-front
+
+```
+
+# 自動調整 Pod
+
+```
+kubectl autoscale deployment azure-vote-front --cpu-percent=50 --min=3 --max=10
 
 ```
