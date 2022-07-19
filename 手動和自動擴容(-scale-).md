@@ -24,3 +24,11 @@ ex: 平均 CPU 使用率超過其所要求使用量的 50%，則自動調整程�
 kubectl autoscale deployment azure-vote-front --cpu-percent=50 --min=3 --max=10
 
 ```
+
+## 查看自動調整程式的狀態，請使用 kubectl get hpa 命令，如下所示：
+
+```
+kubectl get hpa
+```
+NAME               REFERENCE                     TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
+azure-vote-front   Deployment/azure-vote-front   0% / 50%   3         10        3          2m
