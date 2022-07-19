@@ -1,6 +1,7 @@
 # 透過 Azure CLI 協助安裝。
 ```
 az aks install-cli
+
 有了 kubectl，接著要讓它可以連上 AKS 創建的 K8s Cluster。這裡要利用 Azure CLI 來幫我們取得 credentials。
 
 az aks get-credentials --resource-group tryAKS --name tryAKSCluster
