@@ -17,6 +17,8 @@ kubectl scale --replicas=5 deployment/azure-vote-front
 
 # 自動調整 Pod
 
+* 若要使用自動調整程式，必須為您 Pod 中所有容器和 Pod 定義 CPU 要求和限制
+
 ```
 kubectl autoscale deployment azure-vote-front --cpu-percent=50 --min=3 --max=10
 
