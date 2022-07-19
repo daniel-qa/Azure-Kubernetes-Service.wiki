@@ -12,7 +12,7 @@ az aks get-credentials --resource-group CoreServiceRG-Test --name mycluster
 
 kubectl get nodes
 ```
-# 檢查目前的用戶
+# 列出您可存取的訂用帳戶。
 ```
 az account list
 ```
