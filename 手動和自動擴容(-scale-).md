@@ -12,7 +12,6 @@ kubectl get pods
 
 ```
 kubectl scale --replicas=5 deployment/azure-vote-front
-
 ```
 
 # 自動調整 Pod
