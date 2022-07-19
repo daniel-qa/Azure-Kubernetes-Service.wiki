@@ -12,7 +12,11 @@ az aks get-credentials --resource-group CoreServiceRG-Test --name mycluster
 
 kubectl get nodes
 ```
+# 檢查目前前 Cluster
 
+```
+kubectl config current-context
+```
 # 查詢相關
 ```
 kubectl get nodes  
@@ -24,6 +28,7 @@ kubectl describe pods my-pod
 kubectl describe pods azure-vote-back
 
 ```
+
 
 # 部署相關
 kubectl apply -f azure-vote.yaml
