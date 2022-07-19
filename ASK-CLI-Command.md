@@ -1,3 +1,8 @@
+# 在 Windows 上安装 Azure CLI
+
+```
+https://docs.microsoft.com/zh-cn/cli/azure/install-azure-cli-windows?tabs=azure-cli
+```
 # 透過 Azure CLI 協助安裝。
 ```
 az aks install-cli
