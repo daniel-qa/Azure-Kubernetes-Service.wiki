@@ -10,3 +10,5 @@
 
 
 ## Demo
+
+* [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
