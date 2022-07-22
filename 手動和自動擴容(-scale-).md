@@ -1,3 +1,5 @@
+https://docs.microsoft.com/zh-tw/azure/aks/tutorial-kubernetes-scale?tabs=azure-cli#autoscale-pods
+
 # 手動調整 Pod
 
 (https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#get) 命令，如下所示：
