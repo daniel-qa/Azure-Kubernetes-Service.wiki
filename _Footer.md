@@ -3,3 +3,5 @@
 * [Load-Balancer](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Load-Balancer)
 
 * [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4)
+
+* [手動和自動擴容( scale )](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%89%8B%E5%8B%95%E5%92%8C%E8%87%AA%E5%8B%95%E6%93%B4%E5%AE%B9(-scale-))
