@@ -1,7 +1,7 @@
 # LoadBalancer
 
 
-##範例:最簡單的  LoadBalancer設定
+## 範例:最簡單的  LoadBalancer設定
 ```
 ---
 apiVersion: v1
