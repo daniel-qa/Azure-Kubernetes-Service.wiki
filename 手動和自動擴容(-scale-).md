@@ -57,6 +57,12 @@ spec:
 
 ```
 
+使用 kubectl apply 來套用 azure-vote-hpa.yaml 資訊清單檔中定義的自動調整程式。
+
+```
+kubectl apply -f azure-vote-hpa.yaml
+```
+
 
 
 ## 查看自動調整程式的狀態，請使用 kubectl get hpa 命令，如下所示：
