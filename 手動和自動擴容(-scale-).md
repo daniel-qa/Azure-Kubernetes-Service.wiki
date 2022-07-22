@@ -72,7 +72,7 @@ kubectl get hpa
 ```
 * 已建立的 HPA 要先刪掉，不然會互相干擾
 ```
-kubectl delete hpa azure-vote-hpa
+kubectl delete hpa azure-vote
 ```
 
 ```
