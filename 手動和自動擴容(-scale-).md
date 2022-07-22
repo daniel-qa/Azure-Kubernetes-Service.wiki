@@ -70,7 +70,7 @@ kubectl apply -f azure-vote-hpa.yaml
 ```
 kubectl get hpa
 ```
-* 已建立的 HPA 要先刪掉，不然會互相干擾
+* 原有已建立的 HPA 要先刪掉(舊的)，不然會互相干擾
 ```
 kubectl delete hpa azure-vote
 ```
