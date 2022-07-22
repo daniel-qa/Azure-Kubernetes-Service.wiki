@@ -70,6 +70,11 @@ kubectl apply -f azure-vote-hpa.yaml
 ```
 kubectl get hpa
 ```
+* 已建立的 HPA 要先刪掉，不然會互相干擾
+```
+kubectl delete hpa azure-vote-hpa
+```
+
 ```
 NAME               REFERENCE                     TARGETS    MINPODS   MAXPODS   REPLICAS   AGE
 azure-vote-front   Deployment/azure-vote-front   0% / 50%   3         10        3          2m
