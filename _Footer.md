@@ -12,4 +12,4 @@
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
-* [PV, PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/Pod_Volume_Demo.yaml)
+* [StorageClass](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/StorageClass_Demo.yaml)
