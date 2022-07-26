@@ -17,4 +17,4 @@
   * [Pod Volume](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/Pod_Volume_Demo.yaml) 
 
 ## 觀念釐清
-* 磁區和檔案的差異
+* [磁區和檔案的差異](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E7%A3%81%E5%8D%80%E5%92%8C%E6%AA%94%E6%A1%88%E7%9A%84%E5%B7%AE%E7%95%B0)
