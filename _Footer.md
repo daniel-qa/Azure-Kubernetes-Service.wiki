@@ -7,8 +7,6 @@
 * [手動和自動擴容( scale )](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%89%8B%E5%8B%95%E5%92%8C%E8%87%AA%E5%8B%95%E6%93%B4%E5%AE%B9(-scale-))
 
 
-
-
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
@@ -17,3 +15,6 @@
   * [StorageClass](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/StorageClass_Demo.yaml)
   * [PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/PVC_Demo.yaml)
   * [Pod Volume](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/Pod_Volume_Demo.yaml) 
+
+## 觀念釐清
+* 磁區和檔案的差異
