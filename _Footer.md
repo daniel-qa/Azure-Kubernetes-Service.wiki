@@ -10,6 +10,7 @@
 
 * [az disk](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-disk)
 
+* [registry]()
 
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
