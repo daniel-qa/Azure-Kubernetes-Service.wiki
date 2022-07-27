@@ -15,7 +15,7 @@
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
-* [mysql]()
+* [mysql](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/mysql/mysql_demo.md)
 
 * 儲存體
   * PV 
