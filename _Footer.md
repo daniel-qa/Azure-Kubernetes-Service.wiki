@@ -24,7 +24,8 @@
   * [Pod Volume](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/Pod_Volume_Demo.yaml) 
 
 * [ AKS 中建立 Azure File 的 PV ](https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume)
-  
+
+* [Ubuntu](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E6%87%89%E7%94%A8%E6%9C%8D%E5%8B%99/Ubuntu/ubuntu_Demo.md)  
 
 ## 觀念釐清
 * [ Azure 磁碟和 Azure 檔案的差異](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E7%A3%81%E7%A2%9F-%E5%92%8C-Azure-%E6%AA%94%E6%A1%88%E7%9A%84%E5%B7%AE%E7%95%B0)
