@@ -1,0 +1,1 @@
+[az group](https://docs.microsoft.com/zh-tw/cli/azure/group)
