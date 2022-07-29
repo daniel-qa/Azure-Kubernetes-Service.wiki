@@ -4,7 +4,7 @@ https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-logi
 * 登入
 ```
 az login
-az acr login -n  myclusterregistry
+az acr login -n myclusterregistry
 
 ```
 
