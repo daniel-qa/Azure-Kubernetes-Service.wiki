@@ -1,5 +1,5 @@
 ## Issue
-* [az command]() 
+* [az command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
 
 * [Load-Balancer](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Load-Balancer)
 
