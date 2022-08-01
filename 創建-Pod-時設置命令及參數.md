@@ -9,7 +9,12 @@ env:
 command: ["/bin/echo"]
 args: ["$(MESSAGE)"]
 ```
-
+## 在 Shell 来执行命令
+> 有时候，你需要在 Shell 脚本中运行命令。 例如，你要执行的命令可能由多个命令组合而成，或者它就是一个 Shell 脚本。 这时，就可以通过如下方式在 Shell 中执行命令：
+```
+command: ["/bin/sh"]
+args: ["-c", "while true; do echo hello; sleep 10;done"]
+```
 ## 创建一个只包含单个容器的 Pod。添加一个命令与两个参数：
 * [pods/commands.yaml](https://raw.githubusercontent.com/kubernetes/website/main/content/zh-cn/examples/pods/commands.yaml)
 ```
