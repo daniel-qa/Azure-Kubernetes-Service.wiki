@@ -55,12 +55,10 @@ tcp://10.3.240.1:443
 apiVersion: v1
 kind: Pod
 metadata:
-  name: nginx
+  name: busybox
 spec:
   shareProcessNamespace: true
   containers:
-  - name: nginx
-    image: nginx
   - name: shell
     image: busybox
     stdin: true
