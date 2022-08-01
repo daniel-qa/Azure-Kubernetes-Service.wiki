@@ -1,4 +1,7 @@
-
+* 查詢 POD
+```
+kubectl describe pod busybox
+```
 
 * 刪除 deploymetn 相關資源
 ```
