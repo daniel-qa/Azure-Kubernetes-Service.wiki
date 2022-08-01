@@ -50,6 +50,22 @@ command-demo
 tcp://10.3.240.1:443
 ```
 
+* 範例
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  shareProcessNamespace: true
+  containers:
+  - name: nginx
+    image: nginx
+  - name: shell
+    image: busybox
+    stdin: true
+    tty: true
+```
 
 
 
