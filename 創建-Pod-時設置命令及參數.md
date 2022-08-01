@@ -1,6 +1,6 @@
 https://kubernetes.io/zh-cn/docs/tasks/inject-data-application/define-command-argument-container/
 
-[pods/commands.yaml](https://raw.githubusercontent.com/kubernetes/website/main/content/zh-cn/examples/pods/commands.yaml)
+* [pods/commands.yaml](https://raw.githubusercontent.com/kubernetes/website/main/content/zh-cn/examples/pods/commands.yaml)
 ```
 apiVersion: v1
 kind: Pod
