@@ -15,7 +15,7 @@
 
 * [yaml 格式](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/yaml-%E6%A0%BC%E5%BC%8F)
   * [環境變數](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E7%92%B0%E5%A2%83%E8%AE%8A%E6%95%B8)
-  * [command]()
+  * [Command]()
 
 ## 網路
  [Kubernetes的三种外部访问方式：NodePort、LoadBalancer 和 Ingress](https://dockone.io/article/4884)
