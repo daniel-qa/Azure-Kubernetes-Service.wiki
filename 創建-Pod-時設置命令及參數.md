@@ -1,6 +1,15 @@
 https://kubernetes.io/zh-cn/docs/tasks/inject-data-application/define-command-argument-container/
 
 
+## 使用环境变量来设置参数
+```
+env:
+- name: MESSAGE
+  value: "hello world"
+command: ["/bin/echo"]
+args: ["$(MESSAGE)"]
+```
+
 ## 创建一个只包含单个容器的 Pod。添加一个命令与两个参数：
 * [pods/commands.yaml](https://raw.githubusercontent.com/kubernetes/website/main/content/zh-cn/examples/pods/commands.yaml)
 ```
