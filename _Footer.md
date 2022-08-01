@@ -13,6 +13,8 @@
 
 * [registry](https://github.com/daniel-qa/Azure-Kubernetes-Service/tree/main/%E4%BD%BF%E7%94%A8%20Azure%20Container%20Registry%20%E5%B7%A5%E4%BD%9C%E5%BB%BA%E7%BD%AE%E5%92%8C%E5%9F%B7%E8%A1%8C%E5%AE%B9%E5%99%A8%E6%98%A0%E5%83%8F)
 
+* [yaml 格式]()
+
 ## 網路
  [Kubernetes的三种外部访问方式：NodePort、LoadBalancer 和 Ingress](https://dockone.io/article/4884)
 
