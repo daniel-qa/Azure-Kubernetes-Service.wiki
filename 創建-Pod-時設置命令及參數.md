@@ -1,7 +1,33 @@
 https://kubernetes.io/zh-cn/docs/tasks/inject-data-application/define-command-argument-container/
 
-
 ## 使用环境变量来设置参数
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    run: busybox
+  name: busybox
+spec:
+  containers:
+  - command:
+    - /bin/sh
+    - -c
+    - |
+      echo "running below scripts"
+      i=0; 
+      while true; 
+      do 
+        echo "$i: $(date)"; 
+        i=$((i+1)); 
+        sleep 1; 
+      done
+    name: busybox
+    image: busybox
+```
+
+
 
 ```
 apiVersion: v1
