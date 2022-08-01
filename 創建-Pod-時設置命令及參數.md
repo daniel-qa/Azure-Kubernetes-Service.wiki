@@ -78,17 +78,27 @@ tcp://10.3.240.1:443
 
 * 範例
 ```
-apiVersion: v1
-kind: Pod
+apiVersion: apps/v1
+kind: Deployment
 metadata:
   name: busybox
+  labels:
+    app: busybox
 spec:
-  shareProcessNamespace: true
-  containers:
-  - name: shell
-    image: busybox
-    stdin: true
-    tty: true
+  replicas: 1
+  selector:
+    matchLabels:
+      app: busybox
+  template:
+    metadata:
+      labels:
+        app: busybox
+    spec:
+      containers:
+      - name: busybox
+        image: busybox
+        stdin: true
+        tty: true
 ```
 
 
