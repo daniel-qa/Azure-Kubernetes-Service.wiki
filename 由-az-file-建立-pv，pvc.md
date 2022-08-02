@@ -6,9 +6,9 @@ https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
 
 必需: 資源群組、儲存體帳戶，以檔案共用 ( myshare )
 
- * 資源群組 : CoreServiceRG-Test
+ * 資源群組 :  CoreServiceRG-Test
 
- * 儲存體帳戶 : corestorageservicetest
+ * 儲存體帳戶 :  corestorageservicetest
 
- * 檔案共用 (File shares) : myshare
+ * 檔案共用 (File shares) :  myshare
 
