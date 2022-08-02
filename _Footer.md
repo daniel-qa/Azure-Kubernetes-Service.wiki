@@ -29,7 +29,7 @@
 * [nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
 
 * 儲存體
-  * [PV,PVC pod](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
+  * [PV,PVC Pod](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
     * [pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pvc.yaml)
     * [pv](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pv.yaml)
     
