@@ -31,7 +31,6 @@
 * 儲存體
   * [PV,PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
   * [StorageClass](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/StorageClass_Demo.yaml)
-  * [Pod Volume](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/Pod_Volume_Demo.yaml) 
 
 * [ AKS 中建立 Azure File 的 PV ](https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume)
 
