@@ -9,7 +9,7 @@
 
 * [az file](https://docs.microsoft.com/zh-tw/azure/storage/files/storage-how-to-use-files-portal?tabs=azure-portal)
 
-  *[由 az file 建立 pv，pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E7%94%B1-az-file-%E5%BB%BA%E7%AB%8B-pv%EF%BC%8Cpvc)
+  * [由 az file 建立 pv，pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E7%94%B1-az-file-%E5%BB%BA%E7%AB%8B-pv%EF%BC%8Cpvc)
 
 * [az disk](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-disk)
 
