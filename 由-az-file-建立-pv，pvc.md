@@ -64,3 +64,7 @@ spec:
         shareName: myshare  # required
         mountOptions: "dir_mode=0777,file_mode=0777,cache=strict,actimeo=30"  # optional
 ```
+* 創建 azure file pod
+```
+kubectl apply -f azure-files-pod.yaml
+```
