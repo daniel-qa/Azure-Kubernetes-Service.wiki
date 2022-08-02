@@ -12,3 +12,8 @@ https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
 
  * 檔案共用 (File shares) :  myshare
 
+ * 取得 storage account key
+   (STORAGE_KEY)
+```
+  az storage account keys list --resource-group CoreServiceRG-Test --account-name corestorageservicetest --query "[0].value" -o tsv
+```
