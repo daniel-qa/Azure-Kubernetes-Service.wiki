@@ -134,7 +134,13 @@ spec:
 kubectl apply -f azurefile-mount-options-pv.yaml
 kubectl apply -f azurefile-mount-options-pvc.yaml
 ```
+確認已建立 PersistentVolumeClaim 並系結至 PersistentVolume。
+```
+$ kubectl get pvc azurefile
 
+NAME        STATUS   VOLUME      CAPACITY   ACCESS MODES   STORAGECLASS   AGE
+azurefile   Bound    azurefile   5Gi        RWX            azurefile      5s
+```
 
 
 
