@@ -29,7 +29,7 @@
 * [nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
 
 * 儲存體
-  * [PV](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
+  * [PV,PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
   * [StorageClass](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/StorageClass_Demo.yaml)
   * [PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/PVC_Demo.yaml)
   * [Pod Volume](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/Pod_Volume_Demo.yaml) 
