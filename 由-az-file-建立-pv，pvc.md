@@ -61,6 +61,6 @@ spec:
       readOnly: false
       volumeAttributes:
         secretName: azure-secret  # required
-        shareName: aksshare  # required
+        shareName: myshare  # required
         mountOptions: "dir_mode=0777,file_mode=0777,cache=strict,actimeo=30"  # optional
 ```
