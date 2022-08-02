@@ -9,7 +9,9 @@ https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
 * 儲存體帳戶 
 
  resource Gourp : CoreServiceRG-Test
+
  Storage Account : corestorageservicetest
+
  File shares : myshare
 
    
