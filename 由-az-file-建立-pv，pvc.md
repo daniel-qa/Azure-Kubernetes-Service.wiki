@@ -111,7 +111,23 @@ spec:
     - nosharesock
     - nobrl
 ```
-建立azurefile-mount-options-pvc.yaml檔案, 並使用 PersistentVolume 的 PersistentVolumeClaim。 例如：
+建立azurefile-mount-options-pvc.yaml檔案, 裡面的 PersistentVolumeClaim 使用 PersistentVolume 。 例如：
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: azurefile
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: azurefile-csi
+  volumeName: azurefile
+  resources:
+    requests:
+      storage: 5Gi
+
+```
+
 
 
 
