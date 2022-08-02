@@ -64,12 +64,6 @@ spec:
         shareName: myshare  # required
         mountOptions: "dir_mode=0777,file_mode=0777,cache=strict,actimeo=30"  # optional
 
-#    volumes:
-#      - name: azure
-#        persistentVolumeClaim:
-#          claimName: azurefile
-
-
 ```
 * 創建 azure file pod
 ```
