@@ -153,6 +153,7 @@ azurefile   Bound    azurefile   5Gi        RWX            azurefile      5s
       claimName: azurefile
 ```
 
+
 * 由於 Pod 規格無法就地更新，請使用 kubectl 命令來刪除，然後重新建立 Pod：
 ```
 kubectl delete pod mypod
