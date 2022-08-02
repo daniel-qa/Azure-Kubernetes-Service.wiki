@@ -17,3 +17,6 @@ https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
 ```
   az storage account keys list --resource-group CoreServiceRG-Test --account-name corestorageservicetest --query "[0].value" -o tsv
 ```
+```
+   zQSbJ/7CTamf1sbFFPeSIcZNMvlwuIgla+3HzWguuDMP97PIN3o6DYM9FzR5v+w8xcMJBhEw+TWlIepOMUYWOw==
+```
