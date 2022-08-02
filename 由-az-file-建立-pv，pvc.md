@@ -27,3 +27,8 @@ Kubernetes 必須要有認證才能存取前面步驟中建立的檔案共用。
 ```
 kubectl create secret generic azure-secret --from-literal=azurestorageaccountname=corestorageservicetest --from-literal=azurestorageaccountkey=zQSbJ/7CTamf1sbFFPeSIcZNMvlwuIgla+3HzWguuDMP97PIN3o6DYM9FzR5v+w8xcMJBhEw+TWlIepOMUYWOw==
 ```
+
+## 將檔案共用掛接為內嵌磁片區
+
+若要將Azure 檔案儲存體共用掛接至 Pod，請在容器規格中設定磁片區。
+
