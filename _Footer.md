@@ -8,7 +8,9 @@
 * [手動和自動擴容( scale )](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%89%8B%E5%8B%95%E5%92%8C%E8%87%AA%E5%8B%95%E6%93%B4%E5%AE%B9(-scale-))
 
 * [az file](https://docs.microsoft.com/zh-tw/azure/storage/files/storage-how-to-use-files-portal?tabs=azure-portal)
+
   *[由 az file 建立 pv，pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E7%94%B1-az-file-%E5%BB%BA%E7%AB%8B-pv%EF%BC%8Cpvc)
+
 * [az disk](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-disk)
 
 * [registry](https://github.com/daniel-qa/Azure-Kubernetes-Service/tree/main/%E4%BD%BF%E7%94%A8%20Azure%20Container%20Registry%20%E5%B7%A5%E4%BD%9C%E5%BB%BA%E7%BD%AE%E5%92%8C%E5%9F%B7%E8%A1%8C%E5%AE%B9%E5%99%A8%E6%98%A0%E5%83%8F)
