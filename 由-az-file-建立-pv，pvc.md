@@ -125,7 +125,11 @@ spec:
   resources:
     requests:
       storage: 5Gi
-
+```
+* 建立 PersistentVolume 和 PersistentVolumeClaim。
+```
+kubectl apply -f azurefile-mount-options-pv.yaml
+kubectl apply -f azurefile-mount-options-pvc.yaml
 ```
 
 
