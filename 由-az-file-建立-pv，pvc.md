@@ -79,6 +79,7 @@ kubectl apply -f azure-files-pod.yaml
 
 fileMode和dirMode的預設值為0777。
 
+* azurefile-mount-options-pv.yaml
 ```
 apiVersion: v1
 kind: PersistentVolume
@@ -112,6 +113,8 @@ spec:
     - nobrl
 ```
 建立azurefile-mount-options-pvc.yaml檔案, 裡面的 PersistentVolumeClaim 使用 PersistentVolume 。 例如：
+
+* azurefile-mount-options-pvc.yaml
 ```
 apiVersion: v1
 kind: PersistentVolumeClaim
