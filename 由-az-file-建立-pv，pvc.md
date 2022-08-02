@@ -152,7 +152,7 @@ azurefile   Bound    azurefile   5Gi        RWX            azurefile      5s
     persistentVolumeClaim:
       claimName: azurefile
 ```
-
+p.s 在 spc: 之下，縮排兩個空白
 
 * 由於 Pod 規格無法就地更新，請使用 kubectl 命令來刪除，然後重新建立 Pod：
 ```
