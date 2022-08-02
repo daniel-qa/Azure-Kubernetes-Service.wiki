@@ -29,8 +29,11 @@
 * [nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
 
 * 儲存體
-  * [PV,PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
- 
+  * [PV,PVC pod](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
+    * [pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pvc.yaml)
+    * [pv](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pv.yaml)
+    
+
 * [ AKS 中建立 Azure File 的 PV ](https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume)
 
 * [Ubuntu](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E6%87%89%E7%94%A8%E6%9C%8D%E5%8B%99/Ubuntu/ubuntu_Demo.md)  
