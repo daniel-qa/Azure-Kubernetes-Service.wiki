@@ -68,3 +68,9 @@ spec:
 ```
 kubectl apply -f azure-files-pod.yaml
 ```
+現在已有一個 Azure 檔案共用掛接在 /mnt/azure 的執行中 Pod。
+ 
+使用 kubectl describe pod mypod 來驗證是否已成功掛接共用。
+```
+ kubectl describe pod mypod
+```
