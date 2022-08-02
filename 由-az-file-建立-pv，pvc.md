@@ -24,6 +24,6 @@ zQSbJ/7CTamf1sbFFPeSIcZNMvlwuIgla+3HzWguuDMP97PIN3o6DYM9FzR5v+w8xcMJBhEw+TWlIepO
 ## 建立 Kubernetes 祕密
 Kubernetes 必須要有認證才能存取前面步驟中建立的檔案共用。 
 這些認證會儲存在 [Kubernetes 祕密]，並在建立 Kubernetes Pod 時參考。
-
 ```
+kubectl create secret generic azure-secret --from-literal=azurestorageaccountname=corestorageservicetest --from-literal=azurestorageaccountkey=zQSbJ/7CTamf1sbFFPeSIcZNMvlwuIgla+3HzWguuDMP97PIN3o6DYM9FzR5v+w8xcMJBhEw+TWlIepOMUYWOw==
 ```
