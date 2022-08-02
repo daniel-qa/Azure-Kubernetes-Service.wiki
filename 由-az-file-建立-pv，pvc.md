@@ -96,8 +96,8 @@ spec:
     readOnly: false
     volumeHandle: unique-volumeid  # make sure this volumeid is unique in the cluster
     volumeAttributes:
-      resourceGroup: EXISTING_RESOURCE_GROUP_NAME  # optional, only set this when storage account is not in the same resource group as agent node
-      shareName: aksshare
+      resourceGroup: CoreServiceRG-Test  # optional, only set this when storage account is not in the same resource group as agent node
+      shareName: myshare
     nodeStageSecretRef:
       name: azure-secret
       namespace: default
@@ -110,6 +110,5 @@ spec:
     - cache=strict
     - nosharesock
     - nobrl
-
 ```
 
