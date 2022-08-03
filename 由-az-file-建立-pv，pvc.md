@@ -1,5 +1,7 @@
 https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
 
+* 記得要先建立檔案共用( share file) , 並將名稱填入 shareName 欄位值：
+
 
 使用 Azure 檔案服務作為 Kubernetes 磁碟區之前，
 必須建立 Azure 儲存體帳戶與檔案共用。 
