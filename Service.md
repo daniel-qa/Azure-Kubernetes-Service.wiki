@@ -10,7 +10,7 @@ metadata:
 spec:
   type: ClusterIP
   ports:
-  - port: 80
+  - port: 9000
   selector:
     app: php-fpm
 ```
