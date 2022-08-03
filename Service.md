@@ -1,3 +1,5 @@
+https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applications-service/
+
 # Service 
 * 內部 port
 ```
@@ -6,7 +8,7 @@ kind: Service
 metadata:
   name: php-fpm
   labels:
-    run: my-nginx
+    run: php-fpm
 spec:
   ports:
   - port: 80
