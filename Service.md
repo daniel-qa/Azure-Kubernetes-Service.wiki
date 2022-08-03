@@ -6,6 +6,18 @@ https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applicatio
 apiVersion: v1
 kind: Service
 metadata:
+  name: aks-helloworld-one  
+spec:
+  type: ClusterIP
+  ports:
+  - port: 80
+  selector:
+    app: aks-helloworld-one
+```
+```
+apiVersion: v1
+kind: Service
+metadata:
   name: php-fpm
   labels:
     run: php-fpm
