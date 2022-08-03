@@ -29,6 +29,7 @@
 * [nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
 
 * 儲存體
+  * 動態方式建立 PVC( 自動建立 pv)[https://docs.microsoft.com/zh-tw/azure/aks/azure-files-dynamic-pv]
   * [PV,PVC Pod](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
     * [pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pvc.yaml)
     * [pv](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pv.yaml)
