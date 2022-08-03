@@ -15,7 +15,7 @@ spec:
 
 * 建立好後，會自動建好 PV, 和關連到 azfile
 
-* 掛載使用
+* Pod 掛載使用
 ```
 apiVersion: v1
 kind: Pod
