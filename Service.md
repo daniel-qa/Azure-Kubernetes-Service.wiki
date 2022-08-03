@@ -12,7 +12,7 @@ spec:
   ports:
   - port: 80
   selector:
-    app: aks-helloworld-one
+    app: php-fpm
 ```
 ```
 apiVersion: v1
