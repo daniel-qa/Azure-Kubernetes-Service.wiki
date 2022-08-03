@@ -14,17 +14,3 @@ spec:
   selector:
     app: php-fpm
 ```
-```
-apiVersion: v1
-kind: Service
-metadata:
-  name: php-fpm
-  labels:
-    run: php-fpm
-spec:
-  ports:
-  - port: 80
-    protocol: TCP
-  selector:
-    run: php-fpm
-```
