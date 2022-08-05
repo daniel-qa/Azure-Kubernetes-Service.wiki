@@ -10,11 +10,7 @@
 * [動態建立PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%8B%95%E6%85%8B%E5%BB%BA%E7%AB%8BPVC)
 
 * [靜態建立PV，PVC (檔案共用)](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%EF%BC%8CPVC)
-  * [fileshare_pv.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_pv.yaml)
-  * [fileshare_pvc.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_pvc.yaml)
-  * [fileshare_mount_pod.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_mount_pod.yaml)
-
-
+ 
 * [手動建立 az disk](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-disk)
 
 * [registry](https://github.com/daniel-qa/Azure-Kubernetes-Service/tree/main/%E4%BD%BF%E7%94%A8%20Azure%20Container%20Registry%20%E5%B7%A5%E4%BD%9C%E5%BB%BA%E7%BD%AE%E5%92%8C%E5%9F%B7%E8%A1%8C%E5%AE%B9%E5%99%A8%E6%98%A0%E5%83%8F)
