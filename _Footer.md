@@ -9,7 +9,7 @@
 
 * [動態建立PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%8B%95%E6%85%8B%E5%BB%BA%E7%AB%8BPVC)
 
-* [靜態建立PV，PVC(檔案共用)](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%EF%BC%8CPVC)
+* [靜態建立PV，PVC (檔案共用)](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%EF%BC%8CPVC)
   * [fileshare_pv.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_pv.yaml)
   * [fileshare_pvc.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_pvc.yaml)
   * [fileshare_mount_pod.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_mount_pod.yaml)
