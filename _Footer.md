@@ -44,3 +44,6 @@
 * [ Azure 磁碟和 Azure 檔案的差異](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E7%A3%81%E7%A2%9F-%E5%92%8C-Azure-%E6%AA%94%E6%A1%88%E7%9A%84%E5%B7%AE%E7%95%B0)
 
 * [中文名詞翻譯](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E4%B8%AD%E6%96%87%E5%90%8D%E8%A9%9E%E7%BF%BB%E8%AD%AF)
+
+* [問題排除]()
+ 
