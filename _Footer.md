@@ -45,5 +45,5 @@
 
 * [中文名詞翻譯](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E4%B8%AD%E6%96%87%E5%90%8D%E8%A9%9E%E7%BF%BB%E8%AD%AF)
 
-* [問題排除]()
+* [問題排除](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
  
