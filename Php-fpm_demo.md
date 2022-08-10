@@ -16,5 +16,5 @@ Now, you can use the Redis class in your php code.
 
 # 查詢 larvel 套件
 ``
- php artisan
+[php artisan] (https://laravel.tw/docs/4.2/quick
 ``
