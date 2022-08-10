@@ -13,3 +13,8 @@ sudo service php7.0-fpm restart
 Now, you can use the Redis class in your php code.
 
 ```
+
+# 查詢 larvel 套件
+``
+ php artisan
+``
