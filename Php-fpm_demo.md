@@ -2,8 +2,12 @@
 
 # 安裝 php redis extension
 ```
-sudo pecl install redis
+
+RUN pecl install redis && docker-php-ext-enable redis
+
+
 sudo service php7.0-fpm restart
+
 (optional: run php -m for listing the php modules).
 
 Now, you can use the Redis class in your php code.
