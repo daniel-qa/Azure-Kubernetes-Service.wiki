@@ -26,9 +26,9 @@
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
-* [mysql](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/mysql/mysql_demo.md)
-* [nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
-
+* [Mysql](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/mysql/mysql_demo.md)
+* [Nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
+* [Php-fpm]()
 * 儲存體
   * [動態方式建立PVC](https://docs.microsoft.com/zh-tw/azure/aks/azure-files-dynamic-pv)
   * [PV,PVC Pod](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
