@@ -54,7 +54,8 @@ args: ["command one; command two && command three"]
 然後將 args 作為命令傳遞給 shell。
 
 在 shell 腳本中，分號分隔命令，&&如果第一個成功，則有條件地運行以下命令。
-在上面的例子中，它總是在command one之後運行command two，並且只有在command three成功command two時才運行。
+在上面的例子中，它總是在command one之後運行command two，
+並且只有在command three成功command two時才運行。
 
 
 
