@@ -50,7 +50,11 @@ spec:  # specification of the pod’s contents
 command: ["/bin/sh","-c"]
 args: ["command one; command two && command three"]
 ```
-解釋：上面command ["/bin/sh", "-c"]寫著“運行一個shell，並執行以下指令”。然後將 args 作為命令傳遞給 shell。在 shell 腳本中，分號分隔命令，&&如果第一個成功，則有條件地運行以下命令。在上面的例子中，它總是在command one之後運行command two，並且只有在command three成功command two時才運行。
+解釋：上面command ["/bin/sh", "-c"] 寫著“運行一個shell，並執行以下指令”。
+然後將 args 作為命令傳遞給 shell。
+
+在 shell 腳本中，分號分隔命令，&&如果第一個成功，則有條件地運行以下命令。
+在上面的例子中，它總是在command one之後運行command two，並且只有在command three成功command two時才運行。
 
 
 
