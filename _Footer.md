@@ -23,6 +23,10 @@
 * [Helm ](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Helm_demo)
 
 * [Laravel 使用 Redis](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Laravel-%E4%BD%BF%E7%94%A8-Redis)
+
+* [ConfigMap](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/ConfigMap) 
+
+
 ## 網路
  [Kubernetes的三种外部访问方式：NodePort、LoadBalancer 和 Ingress](https://dockone.io/article/4884)
 
