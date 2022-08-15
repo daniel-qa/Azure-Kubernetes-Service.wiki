@@ -38,6 +38,7 @@
 * [Nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
 * [Php-fpm](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Php-fpm_demo)
 * 儲存體
+  * [建立儲存體類別]()
   * [動態方式建立PVC](https://docs.microsoft.com/zh-tw/azure/aks/azure-files-dynamic-pv)
   * [PV,PVC Pod](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azure-files-pod.yaml) 
     * [pvc](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/PV%2CPVC/azurefile-mount-options-pvc.yaml)
