@@ -45,5 +45,7 @@ kubectl edit configmap special-config
 
 * 获取该ConfigMap的内容。
 ```
-kubectl get configmap nginx-config -o yaml
+kubectl get configmap -o yaml nginx-config 
+kubectl get -o yaml configmap/php-ini
+
 ```
