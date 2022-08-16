@@ -37,3 +37,8 @@ spec:
           configMap:
             name: confnginx
 ```
+
+* 修改 configmap
+```
+kubectl edit configmap special-config
+```
