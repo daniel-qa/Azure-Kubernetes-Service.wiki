@@ -6,3 +6,32 @@ https://www.qikqiak.com/post/pod-mount-single-file/
 $ kubectl create configmap confnginx --from-file=nginx.conf
 
 ```
+
+2 .创建一个 nginx 的 Pod，通过上面的 configmap 挂载 nginx.conf 配置文件，保存为 nginx.yaml：
+
+```
+apiVersion: extensions/v1beta1
+kind: Deployment
+metadata:
+  name: ngtest
+spec:
+  template:
+    metadata:
+      labels:
+        app: nginx
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.7.9
+          ports:
+          - containerPort: 80
+          volumeMounts:
+            - name: nginx-config
+              mountPath: /etc/nginx/nginx.conf
+              subPath: nginx.conf
+      volumes:
+        - name: nginx-config
+          configMap:
+
+
+```
