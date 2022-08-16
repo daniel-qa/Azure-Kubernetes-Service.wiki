@@ -47,5 +47,4 @@ kubectl edit configmap special-config
 ```
 kubectl get configmap -o yaml nginx-config 
 kubectl get -o yaml configmap/php-ini
-
 ```
