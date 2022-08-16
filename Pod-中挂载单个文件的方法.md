@@ -32,6 +32,5 @@ spec:
       volumes:
         - name: nginx-config
           configMap:
-
-
+            name: confnginx
 ```
