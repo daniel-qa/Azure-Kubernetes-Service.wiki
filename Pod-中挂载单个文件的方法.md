@@ -42,3 +42,8 @@ spec:
 ```
 kubectl edit configmap special-config
 ```
+
+* 获取该ConfigMap的内容。
+```
+kubectl get configmap nginx-config -o yaml
+```
