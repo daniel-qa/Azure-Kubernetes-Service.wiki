@@ -6,6 +6,8 @@ https://www.qikqiak.com/post/pod-mount-single-file/
 $ kubectl create configmap confnginx --from-file=nginx.conf
 
 kubectl create configmap laravel-ini  --from-file=laravel.ini
+kubectl create configmap xlaravel-pool-conf  --from-file=xlaravel.pool.conf
+kubectl create configmap php-ini  --from-file=php.ini
 ```
 
 2 .创建一个 nginx 的 Pod，通过上面的 configmap 挂载 nginx.conf 配置文件，保存为 nginx.yaml：
