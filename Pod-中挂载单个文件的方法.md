@@ -41,6 +41,8 @@ spec:
 * 修改 configmap
 ```
 kubectl edit configmap special-config
+kubectl edit configmap -n default php-ini -o yaml
+
 ```
 
 * 获取该ConfigMap的内容。
