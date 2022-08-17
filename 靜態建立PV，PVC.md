@@ -31,4 +31,5 @@ https://docs.microsoft.com/en-us/azure/aks/azure-files-volume
 [永續性磁片區宣告](https://docs.microsoft.com/zh-tw/azure/aks/concepts-storage#persistent-volume-claims) (PVC) 。
 
 ***
-* 掛載參數說明 :  [mount.cifs - 手冊頁](https://www.mankier.com/8/mount.cifs#)
+* 掛載參數說明 :  
+  [mount.cifs - 手冊頁](https://www.mankier.com/8/mount.cifs#)
