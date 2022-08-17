@@ -25,5 +25,6 @@ https://docs.microsoft.com/en-us/azure/aks/azure-files-volume
 * 儲存體類別
 ```
 這兩個儲存體類別上的回收原則可確保刪除個別 PV 時，會刪除基礎Azure 檔案儲存體共用。 
-儲存體類別也會將檔案共用設定為可擴充，您只需要以新的大小編輯 [永續性磁片區宣告](https://docs.microsoft.com/zh-tw/azure/aks/concepts-storage#persistent-volume-claims) (PVC) 。
+儲存體類別也會將檔案共用設定為可擴充，您只需要以新的大小編輯 [永續性磁片區宣告](PVC) 。
 ```
+[永續性磁片區宣告](https://docs.microsoft.com/zh-tw/azure/aks/concepts-storage#persistent-volume-claims) (PVC) 。
