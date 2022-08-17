@@ -33,6 +33,7 @@
 ## 命名空間
   * [NameSpace、Deployments 概念說明](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/NameSpace%E3%80%81Deployments-%E6%A6%82%E5%BF%B5%E8%AA%AA%E6%98%8E)
 
+ * [kubernetes pod间通信,跨namespace互访]()
 
 * [Service]()  
 ## Demo
