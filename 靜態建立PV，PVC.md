@@ -18,8 +18,6 @@
 >  [fileshare_mount_pod.yaml](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%2C%20PVC(%20%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%20)/fileshare_mount_pod.yaml)
 5. 可以使用 UI 檢視file share ，並上傳/修改資料
 
-
-
 ***
 * Files share 參考
 
@@ -31,3 +29,6 @@ https://docs.microsoft.com/en-us/azure/aks/azure-files-volume
 儲存體類別也會將檔案共用設定為可擴充，您只需要以新的大小編輯 [永續性磁片區宣告](PVC) 。
 ```
 [永續性磁片區宣告](https://docs.microsoft.com/zh-tw/azure/aks/concepts-storage#persistent-volume-claims) (PVC) 。
+
+***
+* [mount.cifs - 手冊頁](https://www.mankier.com/8/mount.cifs#)
