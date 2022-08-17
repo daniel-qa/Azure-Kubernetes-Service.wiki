@@ -30,6 +30,10 @@
 ## 網路
  [Kubernetes的三种外部访问方式：NodePort、LoadBalancer 和 Ingress](https://dockone.io/article/4884)
 
+## 命名空間
+  [NameSpace、Deployments 概念說明]()
+
+
 * [Service]()  
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
