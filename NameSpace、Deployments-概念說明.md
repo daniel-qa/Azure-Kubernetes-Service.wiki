@@ -16,7 +16,11 @@ kube-system   Active   1d
 * kube-system：此命名空間是 K8s 系統自帶物件之運作區。
 * kube-public：此命名空間其特性是[公用]，每個用戶都可存取此空間下的資源服務。
 ```
-K8s 可透過 context 變更預設的命名空間，可以透過指令kubectl config current-context得知目前 context。
+K8s 可透過 context 變更預設的命名空間，可以透過指令 kubectl config current-context 得知目前 context。
+```
+kubectl config current-context
+```
+
 變更 context 方式如下：
 
 ```
