@@ -1,6 +1,5 @@
 https://szlforgithub.github.io/post/composer/
 
-
 ## composer install
 composer install指令會去找專案內的 **composer.lock**，並按照裡面記錄的套件和版號安裝。
 
@@ -15,6 +14,11 @@ composer update 則會**根據 composer.json 中指定的版本下載。**
 若是用 composer update 的話，就有套件的版本可能不同導致的不相容問題。
 
 另外，在沒有 composer.lock 的情況下， composer install 和 composer update 做的事情是一樣的 (讀取 composer.json 並安裝套件)。
+
+## search
+```
+$ composer search monolog
+```
 
 ## Show
 ```
