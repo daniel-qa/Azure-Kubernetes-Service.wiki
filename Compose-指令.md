@@ -1,5 +1,8 @@
 https://www.runoob.com/w3cnote/composer-install-and-usage.html
 
+## 更新所有依赖
+$ composer update
+
 ## 遇到问题？
 
 1. 建议先将Composer版本升级到最新：
