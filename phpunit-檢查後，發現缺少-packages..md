@@ -23,4 +23,4 @@ Alternatively, you can run Composer with `--ignore-platform-req=ext-gd` to tempo
 Use the option --with-all-dependencies (-W) to allow upgrades, downgrades and removals for packages currently locked to specific versions.
 ```
 
-**php --ini** : see which files are used by PHP in CLI mode.
+Run **php --ini** : in a terminal to see which files are used by PHP in CLI mode.
