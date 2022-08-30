@@ -2,7 +2,7 @@ https://szlforgithub.github.io/post/composer/
 
 
 ## composer install
-composer install 指令會去找專案內的 **composer.lock**，並按照裡面記錄的套件和版號安裝。
+<b>composer install</b> 指令會去找專案內的 **composer.lock**，並按照裡面記錄的套件和版號安裝。
 
 如果找不到 composer.lock ，就會按照 composer.json 的紀錄安裝，並產生一個 composer.lock。
 
