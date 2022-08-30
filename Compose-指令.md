@@ -16,7 +16,17 @@ composer update 則會**根據 composer.json 中指定的版本下載。**
 
 另外，在沒有 composer.lock 的情況下， composer install 和 composer update 做的事情是一樣的 (讀取 composer.json 並安裝套件)。
 
-以上就是基本的 Composer 使用方式，想了解更多請至參考資料。
+## Show
+```
+# 列出所有已经安装的包
+$ composer show
+
+# 可以通过通配符进行筛选
+$ composer show monolog/*
+
+# 显示具体某个包的信息
+$ composer show monolog/monolog
+```
 
 ## 遇到问题？
 
