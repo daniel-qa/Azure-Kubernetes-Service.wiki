@@ -1,6 +1,6 @@
 https://docs.microsoft.com/zh-tw/troubleshoot/azure/azure-kubernetes/mountoptions-settings-azure-files
 
-* azurefile
+* webfile
 ```
 kind: StorageClass
 apiVersion: storage.k8s.io/v1
