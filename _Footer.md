@@ -10,6 +10,8 @@
 * [動態建立PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%8B%95%E6%85%8B%E5%BB%BA%E7%AB%8BPVC)
 
 * [靜態建立PV，PVC (檔案共用)](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%EF%BC%8CPVC)
+
+* [StorageClass](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/StorageClass)
  
 * [手動建立 az disk](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-disk)
 
