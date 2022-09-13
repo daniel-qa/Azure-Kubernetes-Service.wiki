@@ -5,9 +5,6 @@ https://kubernetes.io/zh-cn/docs/tasks/inject-data-application/define-command-ar
 command: ["/bin/sh"]
 args: ["-c", "while true; do echo hello; sleep 10;done"]
 ```
-command: ["/bin/sh"]
-args: ["-c", "while true; do echo hello; sleep 10;done"]
-```
 
 
 ## 使用环境变量来设置参数
