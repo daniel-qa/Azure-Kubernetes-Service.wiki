@@ -1,6 +1,7 @@
 https://kubernetes.io/zh-cn/docs/tasks/inject-data-application/define-command-argument-container/
 
 ## 執行 shell
+https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/
 ```
 command: ["/bin/sh"]
 args: ["-c", "while true; do echo hello; sleep 10;done"]
