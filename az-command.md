@@ -16,3 +16,9 @@ az group list
 ```
 kubectl describe pod  mysql2-cc8744d5-2p2pl -n default-1660536780924
 ```
+* 查詢所有命名空間 pod
+> --all-namespaces   -A
+```
+kubectl get pod -A 
+```
+
