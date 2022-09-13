@@ -12,3 +12,7 @@ az acr login -n myclusterregistry
 ```
 az group list
 ```
+* 查詢 pod  ( 命名空間 -n, 不填，預設為 default)
+```
+kubectl describe pod  mysql2-cc8744d5-2p2pl -n default-1660536780924
+```
