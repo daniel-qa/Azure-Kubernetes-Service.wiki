@@ -1,6 +1,6 @@
 ## Issue
 * [az command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
-* [Azure 檔案共用]
+* [Azure 檔案共用](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8)
 * Configmap
  > * [Pod 中挂载单个文件的方法](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Pod-%E4%B8%AD%E6%8C%82%E8%BD%BD%E5%8D%95%E4%B8%AA%E6%96%87%E4%BB%B6%E7%9A%84%E6%96%B9%E6%B3%95)
 
