@@ -32,17 +32,19 @@ mountOptions:
 parameters:
   skuName: Standard_LRS
 ```
-mfsymlinks: 啟用對符號連結的支援
+
 
 ## 參數說明
 * cache
 ```
 cache=
 Cache mode. See the section below on CACHE COHERENCY for details. Allowed values are:
-�� none: do not cache file data at all
-�� strict: follow the CIFS/SMB2 protocol strictly
-�� loose: allow loose caching semantics
+none: do not cache file data at all
+strict: follow the CIFS/SMB2 protocol strictly
+loose: allow loose caching semantics
 The default in kernels prior to 3.7 was "loose". As of kernel 3.7 the default is "strict".
+
+mfsymlinks: 啟用對符號連結的支援
 ```
 * [sku_types](https://docs.microsoft.com/zh-tw/rest/api/storagerp/srp_sku_types)
 
