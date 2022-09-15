@@ -1,5 +1,7 @@
 https://docs.microsoft.com/zh-tw/azure/storage/files/storage-how-to-create-file-share?tabs=azure-portal
 
+https://docs.microsoft.com/zh-tw/azure/storage/files/storage-files-scale-targets
+
 ## 檔案共用類型
 
 |  檔案共用類型   | 
@@ -8,7 +10,23 @@ https://docs.microsoft.com/zh-tw/azure/storage/files/storage-how-to-create-file-
 | 標準檔案共用 (GPv2)、GRS/GZRS |
 | 進階檔案共用 (FileStorage)、LRS/ZRS |
 
-https://docs.microsoft.com/zh-tw/azure/storage/files/storage-files-scale-targets
 
 ## Azure 檔案服務延展性和效能目標
 
+
+Azure 檔案擴展目標
+Azure 檔案共用已部署到儲存體帳戶，這是代表共用儲存體集區的最上層物件。 此儲存體集區可以用來部署多個檔案共用。 因此，有三個要考慮的類別：儲存體帳戶、Azure 檔案共用和個別檔案。
+
+### 儲存體帳戶擴展目標
+
+Azure 檔案儲存體的儲存體帳戶有兩種主要類型：
+
+* 一般用途第 2 版 (GPv2) 儲存體帳戶：
+GPv2 儲存體帳戶可讓您在標準/硬碟型 (HDD 型) 的硬體上部署 Azure 檔案共用。 
+除了儲存 Azure 檔案共用，GPv2 儲存體帳戶還可以儲存其他儲存體資源，例如 Blob 容器、佇列或資料表。 
+檔案共用可以部署到最佳化的交易 (預設)、經常性存取或非經常性存取層。
+
+* FileStorage 儲存體帳戶：
+FileStorage 儲存體帳戶可讓您在進階/固態磁碟型 (SSD 型) 硬體上部署 Azure 檔案共用。 
+FileStorage 帳戶只能用來儲存 Azure 檔案共用；
+不能在 FileStorage 帳戶中部署其他儲存體資源 (Blob 容器、佇列、資料表等等)。
