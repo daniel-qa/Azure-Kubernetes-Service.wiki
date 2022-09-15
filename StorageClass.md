@@ -32,3 +32,17 @@ The default in kernels prior to 3.7 was "loose". As of kernel 3.7 the default is
 * [sku_types](https://docs.microsoft.com/zh-tw/rest/api/storagerp/srp_sku_types)
 
 SKU 主要和備援機制有關
+
+* 參考
+
+通过添加-o参数指定挂载可选选项：
+```
+uid：挂载成功后，文件所属的用户。如果未设置uid，则默认uid=0。
+gid：挂载成功后，文件所属的用户组。如果未设置gid，则默认gid=0。
+dir_mode：向用户授予指定目录的读取、写入和执行权限。必须以0开头，例如：0755、0644等。如果未设置dir_more，则默认dir_mode=0755。
+file_mode：向用户授予普通文件的读取、写入和执行权限。必须以0开头，例如：0755、0644等。如果未设置file_mode，则默认file_mode=0755。
+mfsymlinks：支持symbol link功能。
+cache：
+cache=strict：设置SMB文件系统使用客户端缓存。如果未设置cache，则默认cache=strict。
+cache=none：设置SMB文件系统不使用客户端缓存。
+```
