@@ -32,6 +32,7 @@ mountOptions:
 parameters:
   skuName: Standard_LRS
 ```
+mfsymlinks: 啟用對符號連結的支援
 
 ## 參數說明
 * cache
