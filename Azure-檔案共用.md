@@ -38,3 +38,17 @@ FileStorage 帳戶只能用來儲存 Azure 檔案共用；
 | ---- | ---- | ---- |
 | 並行要求速率上限 | 20,000 IOPS |  100,000 IOPS |
 
+
+https://docs.microsoft.com/zh-tw/azure/storage/files/storage-troubleshoot-linux-file-connection-problems
+
+## 針對 Linux (SMB) 中的 Azure 檔案儲存體問題進行疑難排解
+
+###掛接在 Linux VM 上的 Azure 檔案共用效能變慢
+原因 1：快取
+
+效能變慢可能的一個原因是已停用快取。 如果您要重複存取檔案，快取會相當有用，否則可能會產生額外負荷。 在停用之前，請檢查您是否使用快取。
+
+原因 1 的解決方案
+若要查看是否停用快取，請尋找 cache= 項目。
+
+Cache=none 表示已停用快取。 使用預設的 mount 命令或明確地為 mount 命令加上 **cache=strict** 選項來重新掛接共用，以確保啟用預設快取或 "strict" 快取模式。
