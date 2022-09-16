@@ -42,6 +42,7 @@ parameters:
 https://docs.microsoft.com/zh-tw/troubleshoot/azure/azure-kubernetes/mountoptions-settings-azure-files
 
 * webfile
+以下為微軟推薦
 ```
 kind: StorageClass
 apiVersion: storage.k8s.io/v1
