@@ -1,4 +1,24 @@
 https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
+* Ex1
+```
+kind: StorageClass
+apiVersion: storage.k8s.io/v1
+metadata:
+  name: webfile3
+provisioner: kubernetes.io/azure-file
+allowVolumeExpansion: true   # 支援增加容量
+mountOptions:
+  - dir_mode=0777
+  - file_mode=0777
+  - uid=0
+  - gid=0
+  - mfsymlinks
+  - cache=strict
+  - nosharesock
+  - nobrl
+parameters:
+  skuName: Standard_LRS
+```
 * mountOptions
 ```
 kind: StorageClass
