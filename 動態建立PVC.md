@@ -1,4 +1,19 @@
 * 可由 UI 新建 PVC，輸入下列 yaml 檔內容
+> test-nginx-conf-pvc.yaml
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: test-nginx-conf-pvc
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: azurefile-csi
+  resources:
+    requests:
+      storage: 1Gi
+```
+
 ```
 apiVersion: v1
 kind: PersistentVolumeClaim
