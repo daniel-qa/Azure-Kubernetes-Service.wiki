@@ -1,4 +1,4 @@
-*可由 UI 新建 PVC，輸入下列 yaml 檔內容
+* 可由 UI 新建 PVC，輸入下列 yaml 檔內容
 ```
 apiVersion: v1
 kind: PersistentVolumeClaim
