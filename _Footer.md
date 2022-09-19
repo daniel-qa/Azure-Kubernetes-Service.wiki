@@ -1,12 +1,6 @@
 ## Issue
 * [az command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
 * [Azure 檔案共用](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8)
-* Configmap
- > * [Pod 中挂载单个文件的方法](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Pod-%E4%B8%AD%E6%8C%82%E8%BD%BD%E5%8D%95%E4%B8%AA%E6%96%87%E4%BB%B6%E7%9A%84%E6%96%B9%E6%B3%95)
-
-* [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4)
-
-* [手動和自動擴容( scale )](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%89%8B%E5%8B%95%E5%92%8C%E8%87%AA%E5%8B%95%E6%93%B4%E5%AE%B9(-scale-))
 
 * [動態建立PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%8B%95%E6%85%8B%E5%BB%BA%E7%AB%8BPVC)
 
@@ -15,6 +9,14 @@
 * [StorageClass](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/StorageClass)
  
 * [手動建立 az disk](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-disk)
+
+
+* Configmap
+ > * [Pod 中挂载单个文件的方法](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Pod-%E4%B8%AD%E6%8C%82%E8%BD%BD%E5%8D%95%E4%B8%AA%E6%96%87%E4%BB%B6%E7%9A%84%E6%96%B9%E6%B3%95)
+
+* [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4)
+
+* [手動和自動擴容( scale )](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%89%8B%E5%8B%95%E5%92%8C%E8%87%AA%E5%8B%95%E6%93%B4%E5%AE%B9(-scale-))
 
 * [registry](https://github.com/daniel-qa/Azure-Kubernetes-Service/tree/main/%E4%BD%BF%E7%94%A8%20Azure%20Container%20Registry%20%E5%B7%A5%E4%BD%9C%E5%BB%BA%E7%BD%AE%E5%92%8C%E5%9F%B7%E8%A1%8C%E5%AE%B9%E5%99%A8%E6%98%A0%E5%83%8F)
 
