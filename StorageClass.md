@@ -1,7 +1,8 @@
 # 預設的 Storage Class
-
+* azurefile
 * azurefile-csi
-
+* azurefile-csi-premium
+* azurefile-premium
 
 https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
 
