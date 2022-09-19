@@ -6,9 +6,10 @@ azurefile-csi-premium：使用 Azure 進階儲存體來建立 Azure 檔案儲存
 
 # 預設的 Storage Class
 * azurefile
+* azurefile-premium
 * azurefile-csi
 * azurefile-csi-premium
-* azurefile-premium
+
 
 
 https://docs.microsoft.com/zh-tw/azure/aks/azure-files-volume
