@@ -13,6 +13,10 @@ spec:
     requests:
       storage: 1Gi
 ```
+* 使用進階
+```
+azurefile-csi
+```
 
 ```
 apiVersion: v1
