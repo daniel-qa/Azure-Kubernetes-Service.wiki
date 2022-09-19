@@ -1,3 +1,5 @@
+https://learn.microsoft.com/zh-tw/azure/aks/azure-files-csi
+
 # 預設的 Storage Class
 * azurefile
 * azurefile-csi
