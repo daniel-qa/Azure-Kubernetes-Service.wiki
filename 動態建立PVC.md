@@ -15,7 +15,7 @@ spec:
 ```
 * 使用進階
 ```
-azurefile-csi
+azurefile-csi-premium：使用 Azure 進階儲存體來建立 Azure 檔案儲存體共用。
 ```
 
 ```
