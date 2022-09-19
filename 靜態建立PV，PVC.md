@@ -34,6 +34,7 @@ https://docs.microsoft.com/en-us/azure/aks/azure-files-volume
 
 * 資源回收設定參數
 > persistentVolumeReclaimPolicy
+
 > PVC 移除時對應的 PV 動作
 ```
 Retain  保存資料
