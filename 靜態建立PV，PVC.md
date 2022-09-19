@@ -32,6 +32,22 @@ https://docs.microsoft.com/en-us/azure/aks/azure-files-volume
 ```
 [永續性磁片區宣告](https://docs.microsoft.com/zh-tw/azure/aks/concepts-storage#persistent-volume-claims) (PVC) 。
 
+* 資源回收設定參數
+> persistentVolumeReclaimPolicy
+> PVC 移除時對應的 PV 動作
+```
+Retain  保存資料
+
+預設值 
+Delete
+對應的 PV 資源和資料一同刪除
+
+Recycle
+保留 PV，移除資料
+```
+
 ***
 * 掛載參數說明 :  
   [mount.cifs - 手冊頁](https://www.mankier.com/8/mount.cifs#)
+
+
