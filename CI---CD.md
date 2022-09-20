@@ -9,3 +9,6 @@
 1. 架設一個固定的 Kubernetes 叢集供 CI 流水線測試
 
 2. CI 架構中動態產生 Kubernetes 叢集來測試
+
+```
+實務上，先採固定 Cluster ，動態產生 pod
