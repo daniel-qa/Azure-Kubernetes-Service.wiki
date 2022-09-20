@@ -23,7 +23,10 @@ kubectl get pod -A
 ```
 ## kubectl 額外補充
 * 簡寫
-覺得每次下指令都要打 kubectl 很花時間的話，可以透過 alias 來節省時間，例如設定 alias kbs=kubectl 。
+覺得每次下指令都要打 kubectl 很花時間的話，可以透過 alias 來節省時間，例如設定
+```
+ alias kbs=kubectl 。
+```
 
 kubectl 中的各項資源的名稱其實也都有內建的簡寫，可以透過指令
 ```
