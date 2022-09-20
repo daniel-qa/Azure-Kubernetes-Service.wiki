@@ -5,6 +5,20 @@ https://github.com/MicrosoftDocs/azure-docs.zh-tw/blob/master/articles/aks/conce
 azurefile-csi：使用 Azure 標準儲存體來建立 Azure 檔案儲存體共用。
 azurefile-csi-premium：使用 Azure 進階儲存體來建立 Azure 檔案儲存體共用。
 ```
+* NFT Stroage Class
+nfs-sc.yaml
+```
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: azurefile-csi-nfs
+provisioner: azurefile-csi-nfs
+allovVolumeExpansion: true
+parameters:
+  protocol: nfs
+ mountOptions:
+   - nconnect=8
+```
 
 # 預設的 Storage Class
 * azurefile
