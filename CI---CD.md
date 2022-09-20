@@ -1,7 +1,7 @@
 ```
 基於微服務(AKS) 架設，設計相對應產品的CI/CD 流程
 ```
-[CI CD 基礎介紹](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/CI-CD-%E5%9F%BA%E7%A4%8E%E4%BB%8B%E7%B4%B9)
+* [CI CD 基礎介紹](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/CI-CD-%E5%9F%BA%E7%A4%8E%E4%BB%8B%E7%B4%B9)
 # 架構
 
 首先，我們的應用程式需要一個 Kubernetes 來測試，這個 Kubernetes 則有兩種架構
