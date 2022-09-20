@@ -14,11 +14,11 @@ kind: StorageClass
 metadata:
   name: azurefile-csi-nfs
 provisioner: azurefile-csi-nfs
-allovVolumeExpansion: true
+allowVolumeExpansion: true
 parameters:
   protocol: nfs
- mountOptions:
-   - nconnect=8
+mountOptions:
+  - nconnect=8
 ```
 
 # 預設的 Storage Class
