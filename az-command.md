@@ -21,4 +21,14 @@ kubectl describe pod  mysql2-cc8744d5-2p2pl -n default-1660536780924
 ```
 kubectl get pod -A 
 ```
+## kubectl 額外補充
+* 簡寫
+覺得每次下指令都要打 kubectl 很花時間的話，可以透過 alias 來節省時間，例如設定 alias kbs=kubectl 。
+
+kubectl 中的各項資源的名稱其實也都有內建的簡寫，可以透過指令
+```
+kubectl api-resources
+```
+去看到各個資源的簡寫，例如 deployments 可以簡寫成 deploy、services 簡寫成 svc 等。
+
 
