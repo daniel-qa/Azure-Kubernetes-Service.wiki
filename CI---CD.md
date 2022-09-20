@@ -12,3 +12,7 @@
 
 ```
 實務上，先採固定 Cluster ，動態產生 pod
+```
+
+```
+考慮實務上，目前採用 Jenkins 進行  CI/ CD 的 pipeline 作業
