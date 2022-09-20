@@ -6,6 +6,7 @@ azurefile-csi：使用 Azure 標準儲存體來建立 Azure 檔案儲存體共�
 azurefile-csi-premium：使用 Azure 進階儲存體來建立 Azure 檔案儲存體共用。
 ```
 * NFT Stroage Class
+
 nfs-sc.yaml
 ```
 apiVersion: storage.k8s.io/v1
