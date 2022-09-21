@@ -16,3 +16,10 @@
 
 ```
 考慮實務上，目前採用 Jenkins 進行  CI/ CD 的 pipeline 作業
+```
+
+* CI 流程
+```
+ 1. code push to git
+
+
