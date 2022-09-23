@@ -5,10 +5,11 @@ https://learn.microsoft.com/zh-tw/azure/aks/azure-files-csi#nfs-file-shares
 Azure 檔案儲存體 CSI 驅動程式: 新增功能
 > **網路檔案系統 (NFS) 版本 4.1**
 
-NFS 檔案共用
+* NFS 檔案共用
 
 並提供 POSIX 檔案系統支援。 
 POSIX：可移植作業系統介面（Portable Operating System Interface of UNIX)
+
 本節說明如何在 AKS 叢集上使用 NFS 共用與 Azure 檔案 CSI 驅動程式。
 
 先決條件
