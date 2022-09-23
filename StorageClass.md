@@ -2,7 +2,7 @@
 
 https://learn.microsoft.com/zh-tw/azure/aks/azure-files-csi#nfs-file-shares
 
-Azure 檔案儲存體 CSI 驅動程式新增功能
+Azure 檔案儲存體 CSI 驅動程式: 新增功能
 > **網路檔案系統 (NFS) 版本 4.1**
 
 NFS 檔案共用
