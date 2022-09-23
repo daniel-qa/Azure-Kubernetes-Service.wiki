@@ -4,7 +4,7 @@ https://learn.microsoft.com/zh-tw/azure/aks/azure-files-csi#nfs-file-shares
 
 Azure 檔案儲存體 CSI 驅動程式新功能
 > Azure 檔案儲存體的 CSI 驅動程式也支援下列新功能：
-> 網路檔案系統 (NFS) 版本 4.1
+> **網路檔案系統 (NFS) 版本 4.1**
 
 ## NFS Storage Class
 
