@@ -40,7 +40,7 @@ spec:
     - nobrl
 ```
 
-1. pvc 
+1. PVC 
 
 ```
 apiVersion: v1
