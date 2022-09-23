@@ -14,6 +14,7 @@ POSIX：可移植作業系統介面（Portable Operating System Interface of UNI
 
 > 先決條件:
 您的 AKS 叢集服務主體或受控識別必須加入儲存體帳戶的參與者角色。
+
 您的 AKS 叢集控制平面身分識別 (即您的 AKS 叢集名稱) 會新增至裝載 VNet 之資源群組的參與者角色。
 
 ## NFS Storage Class
