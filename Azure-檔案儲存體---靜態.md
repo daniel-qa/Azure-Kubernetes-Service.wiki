@@ -40,7 +40,7 @@ spec:
     - nobrl
 ```
 
-1. PVC 
+1. PVC 設定 PV (volume)
 
 ```
 apiVersion: v1
