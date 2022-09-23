@@ -18,9 +18,19 @@ POSIX：可移植作業系統介面（Portable Operating System Interface of UNI
 
 2.您的 AKS 叢集控制平面身分識別 (即您的 AKS 叢集名稱) 會新增至裝載 VNet 之資源群組的參與者角色。
 
-## NFS Storage Class
-
+* 建立 NFS 檔案共用儲存體類別
+建立名為 nfs-sc.yaml 的檔案
 ```
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: azurefile-csi-nfs
+provisioner: file.csi.azure.com
+allowVolumeExpansion: true
+parameters:
+  protocol: nfs
+mountOptions:
+  - nconnect=8
 ```
 ***
 https://learn.microsoft.com/zh-tw/azure/aks/azure-files-csi
