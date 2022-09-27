@@ -5,6 +5,8 @@ https://www.qikqiak.com/post/pod-mount-single-file/
 ```
 $ kubectl create configmap confnginx --from-file=nginx.conf
 
+kubectl create configmap sok-env --from-file=sok-env
+
 kubectl create configmap laravel-ini  --from-file=laravel.ini
 kubectl create configmap xlaravel-pool-conf  --from-file=xlaravel.pool.conf
 kubectl create configmap php-ini  --from-file=php.ini
