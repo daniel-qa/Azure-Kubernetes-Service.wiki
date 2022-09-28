@@ -22,3 +22,7 @@ mountOptions:
 ```
 kubectl apply -f https://raw.githubusercontent.com/kubernetes-sigs/azurefile-csi-driver/master/deploy/example/nfs/statefulset.yaml
 ```
+* 藉由執行下列命令來驗證磁碟區的內容：
+```
+kubectl exec -it statefulset-azurefile-0 -- df -h
+```
