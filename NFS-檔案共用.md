@@ -4,6 +4,7 @@ https://learn.microsoft.com/zh-tw/azure/aks/azure-files-csi#nfs-file-shares
 # NFS 檔案共用
 
 ## 建立 NFS 檔案共用儲存體類別
+* nfs-sc.yaml
 ```
 apiVersion: storage.k8s.io/v1
 kind: StorageClass
