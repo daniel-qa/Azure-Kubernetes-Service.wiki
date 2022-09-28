@@ -17,3 +17,8 @@ parameters:
 mountOptions:
   - nconnect=8
 ```
+
+# 使用 NFS 支援的檔案共用建立部署
+```
+kubectl apply -f https://raw.githubusercontent.com/kubernetes-sigs/azurefile-csi-driver/master/deploy/example/nfs/statefulset.yaml
+```
