@@ -26,3 +26,8 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes-sigs/azurefile-csi
 ```
 kubectl exec -it statefulset-azurefile-0 -- df -h
 ```
+
+* P.S
+```
+請注意，由於 NFS 檔案共用位於進階帳戶中，檔案共用大小下限為 100GB。 如果您以小型儲存體大小來建立 PVC，可能會遇到與下列類似的錯誤：無法建立檔案共用...大小 (5)...。
+```
