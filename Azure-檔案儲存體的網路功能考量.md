@@ -10,7 +10,7 @@ https://learn.microsoft.com/zh-tw/azure/storage/files/storage-files-networking-o
 ***
 * NFS 只適用，**進階檔案共用 (FileStorage)、LRS/ZRS**
 
-* 安全傳送
+## 安全傳送
 根據預設，不論是透過公用或私人端點存取資料，Azure 儲存體帳戶都需要**安全傳輸方式**。
 Azure 檔案儲存體會針對儲存在 Azure 檔案共用上的所有通訊協定存取，**強制執行需要安全傳輸設定，包含 SMB、NFS 和 FileREST**。
 **需要安全傳輸設定可能要停用，才能允許未加密的流量**。 
