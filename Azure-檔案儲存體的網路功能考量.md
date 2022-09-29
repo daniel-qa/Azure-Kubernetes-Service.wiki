@@ -7,5 +7,5 @@ https://learn.microsoft.com/zh-tw/azure/storage/files/storage-files-networking-o
 * NFS 檔案共用依賴網路層級驗證，因此只能透過受限制的網路存取。 
   **使用 NFS 檔案共用一律會需要某種層級的網路設定。**
 
-
+***
 * NFS 只適用，**進階檔案共用 (FileStorage)、LRS/ZRS**
