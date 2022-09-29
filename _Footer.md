@@ -61,6 +61,9 @@
 
 * [Ubuntu](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/%E6%87%89%E7%94%A8%E6%9C%8D%E5%8B%99/Ubuntu/ubuntu_Demo.md)  
 
+## 參考
+* [Azure 檔案儲存體的網路功能考量](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E6%AA%94%E6%A1%88%E5%84%B2%E5%AD%98%E9%AB%94%E7%9A%84%E7%B6%B2%E8%B7%AF%E5%8A%9F%E8%83%BD%E8%80%83%E9%87%8F
+
 ## 觀念釐清
 * [ Azure 磁碟和 Azure 檔案的差異](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E7%A3%81%E7%A2%9F-%E5%92%8C-Azure-%E6%AA%94%E6%A1%88%E7%9A%84%E5%B7%AE%E7%95%B0)
 
