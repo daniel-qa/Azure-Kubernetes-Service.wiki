@@ -1,12 +1,37 @@
 https://kubernetes.io/zh-cn/docs/tasks/inject-data-application/define-command-argument-container/
 
+## 簡單 Command 指令
+```
+spec:
+  containers:
+  - name: command-demo-container
+    image: debian
+    stdin: true
+    tty: true
+    env:
+      - name: MESSAGE
+        value: "hello world"    
+	command: ["/bin/echo"]
+        args: ["$(MESSAGE)",">","/opt/hello.txt"]
+```
+* 可能 arg 參數
+```
+ #args: ["-c","echo 'server $(PHP_UPSTREAM_CONTAINER):$(PHP_UPSTREAM_PORT); }' > /opt/hello.txt"]
+    
+ #args: ["'upstream php-upstream { server $(PHP_UPSTREAM_CONTAINER):$(PHP_UPSTREAM_PORT); }' > /etc/nginx/conf.d/upstream.conf \
+ # && rm /etc/nginx/conf.d/default.conf"]    
+    
+ #args: ["-c", "while true; do echo hello; sleep 10;done"]
+  
+```
+
+
 ## 執行 shell
 https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/
 ```
 command: ["/bin/sh"]
 args: ["-c", "while true; do echo hello; sleep 10;done"]
 ```
-
 
 ## 使用环境变量来设置参数
 
