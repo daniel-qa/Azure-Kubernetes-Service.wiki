@@ -1,7 +1,9 @@
 # az build
+> 透過 az build 指令，build 本地 dockerfile，並推送到 az regisrty
+
 ```
 az acr build --image sample/hello-world:v1 \
-  --registry myregistryRD  \
+  --registry myregistry  \
   --file Dockerfile . 
 
 ```
