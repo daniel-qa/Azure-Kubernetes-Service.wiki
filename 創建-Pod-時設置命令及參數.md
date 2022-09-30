@@ -14,14 +14,14 @@ spec:
 	command: ["/bin/echo"]
         args: ["$(MESSAGE)",">","/opt/hello.txt"]
 ```
-* 可能 arg 參數
+* 可能 arg 參數形式
 ```
- #args: ["-c","echo 'server $(PHP_UPSTREAM_CONTAINER):$(PHP_UPSTREAM_PORT); }' > /opt/hello.txt"]
+ #  args: ["-c","echo 'server $(PHP_UPSTREAM_CONTAINER):$(PHP_UPSTREAM_PORT); }' > /opt/hello.txt"]
     
- #args: ["'upstream php-upstream { server $(PHP_UPSTREAM_CONTAINER):$(PHP_UPSTREAM_PORT); }' > /etc/nginx/conf.d/upstream.conf \
- # && rm /etc/nginx/conf.d/default.conf"]    
+ #  args: ["'upstream php-upstream { server $(PHP_UPSTREAM_CONTAINER):$(PHP_UPSTREAM_PORT); }' > /etc/nginx/conf.d/upstream.conf \
+ #         && rm /etc/nginx/conf.d/default.conf"]    
     
- #args: ["-c", "while true; do echo hello; sleep 10;done"]
+ #  args: ["-c", "while true; do echo hello; sleep 10;done"]
   
 ```
 
