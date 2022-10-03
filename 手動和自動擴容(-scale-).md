@@ -15,7 +15,7 @@ kubectl get pods
 ```
 kubectl scale --replicas=5 deployment/azure-vote-front
 
-kubectl scale --replicas=5 deployment/laravel
+kubectl scale --replicas=2 deployment/laravel
 
 ```
 
