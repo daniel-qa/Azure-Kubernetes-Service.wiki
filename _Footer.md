@@ -1,7 +1,7 @@
 ## Issue
 * [az command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
 * [az build ](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-build)
-> * Laravel Env 環境設定檔 Rebuild
+> * [Laravel Env 環境設定檔 Rebuild](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Laravel-Env-%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A%E6%AA%94-Rebuild)
 * [Azure 檔案共用](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8)
 * [檔案共用的掛載問題](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%E7%9A%84%E6%8E%9B%E8%BC%89%E5%95%8F%E9%A1%8C)
 * [NFS 檔案共用](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/NFS-%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8)
