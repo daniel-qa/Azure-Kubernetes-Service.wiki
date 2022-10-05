@@ -7,7 +7,9 @@ https://learn.microsoft.com/en-us/cli/azure/acr?view=azure-cli-latest#az-acr-bui
 az acr build --image sample/hello-world:v1 \
   --registry myregistry  \
   --file Dockerfile . 
-
+```
+```
+az acr build --image sample/hello-world:v1 --registry myclusterregistry --file Dockerfile . 
 ```
 
 * az acr list
