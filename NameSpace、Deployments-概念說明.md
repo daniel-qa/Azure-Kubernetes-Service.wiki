@@ -1,7 +1,9 @@
 https://ithelp.ithome.com.tw/articles/10203323
 
 * 查詢命名空間:   **kubectl get ns**
-  kubectl get namespaces --show-labels 
+
+  **kubectl get namespaces --show-labels** 
+
 * [創建新命名空間](https://kubernetes.io/docs/tasks/administer-cluster/namespaces/#creating-a-new-namespace):
 ```
 apiVersion: v1
