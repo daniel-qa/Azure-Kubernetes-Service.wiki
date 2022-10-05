@@ -1,6 +1,6 @@
 https://ithelp.ithome.com.tw/articles/10203323
 
-> 查詢命名空間: **kubectl get ns**
+> 查詢命名空間:   **kubectl get ns**
 
 # NameSpace (命名空間) 概念
 K8s 利用命名空間將特定服務、物件自畫一個空間，可使與其他服務、物件分屬在不同活動空間中，達到互不影響服務的隔離作用。
