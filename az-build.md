@@ -9,3 +9,4 @@ az acr build --image sample/hello-world:v1 \
   --file Dockerfile . 
 
 ```
+https://learn.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az_acr_list
