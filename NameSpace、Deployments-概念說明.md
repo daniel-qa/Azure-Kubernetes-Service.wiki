@@ -8,7 +8,6 @@ kind: Namespace
 metadata:
   name: <insert-namespace-name-here>
 ```
-Creating a new namespace
 
 # NameSpace (命名空間) 概念
 K8s 利用命名空間將特定服務、物件自畫一個空間，可使與其他服務、物件分屬在不同活動空間中，達到互不影響服務的隔離作用。
