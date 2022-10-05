@@ -9,4 +9,11 @@ az acr build --image sample/hello-world:v1 \
   --file Dockerfile . 
 
 ```
+
+* az acr list
+> 列出 Azure Container Registry 中的存放庫
+```
+az acr repository list 
+```
 https://learn.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az_acr_list
+
