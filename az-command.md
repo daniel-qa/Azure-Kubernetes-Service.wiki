@@ -14,6 +14,7 @@ az group list
 ```
 * 查詢 pod  ( 命名空間 -n, 不填，預設為 default)
 ```
+kubectl get pod -n=test
 kubectl describe pod  mysql2-cc8744d5-2p2pl -n default-1660536780924
 ```
 * 查詢所有命名空間 pod
