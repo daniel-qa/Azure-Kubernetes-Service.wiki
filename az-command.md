@@ -25,9 +25,13 @@ kubectl get pod -A
 
 * 查看資源情況
 ```
-1、 查询node 资源情况。Kubectl top node
+1、 查询node 资源情况 
 
-2、 查询Pod资源情况kubectl top pod -n <命名空间名称>
+    Kubectl top node
+
+2、 查询Pod资源情况
+
+    kubectl top pod -n <命名空间名称>
 ```
 
 
