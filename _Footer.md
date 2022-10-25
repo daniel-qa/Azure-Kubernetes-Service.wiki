@@ -48,7 +48,7 @@
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
 
-  > *[Pod CPU 的資源設定](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/pod-%E7%9A%84%E8%B3%87%E6%BA%90%E8%A8%AD%E5%AE%9A)
+  > * [Pod CPU 的資源設定](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/pod-%E7%9A%84%E8%B3%87%E6%BA%90%E8%A8%AD%E5%AE%9A)
 
 * [Mysql](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/mysql/mysql_demo.md)
 * [Nginx](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/nginx/nginx_demo.md)
