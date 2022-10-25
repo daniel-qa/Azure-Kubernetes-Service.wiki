@@ -22,6 +22,15 @@ kubectl describe pod  mysql2-cc8744d5-2p2pl -n default-1660536780924
 ```
 kubectl get pod -A 
 ```
+
+* 查看資源情況
+```
+1、 查询node 资源情况。Kubectl top node
+
+2、 查询Pod资源情况kubectl top pod -n <命名空间名称>
+```
+
+
 ## kubectl 額外補充
 * 簡寫
 覺得每次下指令都要打 kubectl 很花時間的話，可以透過 alias 來節省時間，例如設定
