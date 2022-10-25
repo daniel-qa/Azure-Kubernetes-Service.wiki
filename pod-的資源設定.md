@@ -1,0 +1,21 @@
+```
+  - name: mypod
+
+    image: mcr.microsoft.com/oss/nginx/nginx:1.15.5-alpine
+
+    resources:
+
+      requests:
+
+        cpu: 100m
+
+        memory: 128Mi
+
+      limits:
+
+        cpu: 250m
+
+        memory: 256Mi
+
+
+```
