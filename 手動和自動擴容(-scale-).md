@@ -22,6 +22,7 @@ kubectl scale --replicas=2 deployment/laravel
 # 自動調整 Pod
 
 * 若要使用自動調整程式，必須為您 Pod 中所有容器和 Pod 定義 CPU 要求和限制
+ * HPA 每隔 60 秒會有效更新一次
 
 ex: 平均 CPU 使用率超過其所要求使用量的 50%，則自動調整程式會增加 Pod，最多可達 10 個執行個體。 然後，為此部署定義最少 3 個執行個體：
 ```
