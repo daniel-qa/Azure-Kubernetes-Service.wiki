@@ -1,3 +1,5 @@
+https://learn.microsoft.com/zh-tw/azure/aks/developer-best-practices-resource-management
+
 ## CPU 單位
 ```
 當您定義 CPU 要求或限制時，其值會以 CPU 單位來測量。
