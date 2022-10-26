@@ -7,9 +7,7 @@ https://learn.microsoft.com/zh-tw/azure/aks/developer-best-practices-resource-ma
 1.0 CPU 等同於節點上的一個基礎虛擬 CPU 核心。
 GPU 也會使用相同的測量方式。
 您可以定義以 millicore 測量的分數。 例如，100m 是 0.1 個基礎 vCPU 核心。
-
 ```
-
 ## 範例
 ```
   - name: mypod
