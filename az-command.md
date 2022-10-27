@@ -10,6 +10,26 @@ az acr login -n sokclusterregistry
 
 ```
 
+* 分支管理
+> 查詢分支
+```
+kubectl config get-contexts  
+```
+> 切換分支
+```
+第二欄 NAME 就是 context 的名稱，透過 use-context 指令就能夠在不同的設定檔作切換：
+
+
+kubectl config use-context <context-name>
+像是這樣：
+
+$ kubectl config use-context minikube
+Switched to context "minikube".
+
+$ kubectl config get-contexts
+```
+
+
 * 列出資源群組
 ```
 az group list
