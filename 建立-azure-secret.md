@@ -1,6 +1,6 @@
 https://learn.microsoft.com/zh-tw/azure/aks/azure-files-volume#create-a-kubernetes-secret
 
-* 建立 Kubernetes 祕密
+# 建立 Kubernetes 祕密
 
 1. Get storage account key
 ```
