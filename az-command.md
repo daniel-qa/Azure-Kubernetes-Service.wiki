@@ -6,6 +6,8 @@ https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-logi
 az login
 az acr login -n myclusterregistry
 
+az acr login -n sokclusterregistry
+
 ```
 
 * 列出資源群組
