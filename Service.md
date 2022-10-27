@@ -2,7 +2,7 @@ https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applicatio
 
 # Service 
 
-> 透過 - name: http 來綁定 Service 的 port
+> 透過 **- name: http** 來綁定 Service 的 port
 
 * Deployment Yaml
 ```
