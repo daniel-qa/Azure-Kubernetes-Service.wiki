@@ -46,7 +46,7 @@
 
  * [kubernetes pod间通信,跨namespace互访]()
 
-* [Service]()  
+* [Service](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Service)  
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
