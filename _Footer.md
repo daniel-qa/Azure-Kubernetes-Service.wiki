@@ -6,6 +6,7 @@
 * [檔案共用的掛載問題](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8%E7%9A%84%E6%8E%9B%E8%BC%89%E5%95%8F%E9%A1%8C)
 * [NFS 檔案共用](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/NFS-%E6%AA%94%E6%A1%88%E5%85%B1%E7%94%A8)
 * [靜態建立PV，PVC (檔案共用)](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E9%9D%9C%E6%85%8B%E5%BB%BA%E7%AB%8BPV%EF%BC%8CPVC)
+> * [建立 azure secret](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%BB%BA%E7%AB%8B-azure-secret)
 
 * [動態建立PVC](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%8B%95%E6%85%8B%E5%BB%BA%E7%AB%8BPVC)
 
