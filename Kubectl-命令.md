@@ -25,7 +25,7 @@ https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 kubectl config view
 ```
 
-## 切換分支
+## 切換 Cluster
 ```
 kubectl config get-contexts                          # display list of contexts
 kubectl config current-context                       # display the current-context
