@@ -13,12 +13,6 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 ```
 kubectl set image deployment/frontend www=image:v2               # 滚动更新 "frontend" Deployment 的 "www" 容器镜像
 ``` 
-* Context
-```
-在 Kubernetes 裡面，切換不同的 cluster 是以 context 為單位，一個 context 裡面必需要三個元件，
-分別是 User、Server、Certification。這三個東西說起來也很直觀，
-有個使用者 (User) 必須要有憑證 (Certification) 才能連到某個 Cluster (Server)。
-```
 
 
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
@@ -43,4 +37,10 @@ kubectl config set-cluster my-cluster-name           # set a cluster entry in th
 context 裡面會描述要如何存取到你的 Kubernetes 的 cluster。
 當你今天有兩個 Kubernetes 的 cluster 的時候，分別是正式版的 cluster 跟測試用的 cluster，很頻繁在這兩個 cluster 作切換，
 這時候只需要分別對兩個不同的 context 就可以了，然後利用 kubectl 提供的指令，就能在不同的 cluster 作切換。
+```
+* Context
+```
+在 Kubernetes 裡面，切換不同的 cluster 是以 context 為單位，一個 context 裡面必需要三個元件，
+分別是 User、Server、Certification。這三個東西說起來也很直觀，
+有個使用者 (User) 必須要有憑證 (Certification) 才能連到某個 Cluster (Server)。
 ```
