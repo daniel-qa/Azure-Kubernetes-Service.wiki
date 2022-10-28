@@ -28,7 +28,6 @@ kubectl config view
 kubectl config get-contexts    # display list of contexts
 
 kubectl config use-context MyCluster   # set the default context to my-cluster-name
-
 ```
 * 說明
 ```
