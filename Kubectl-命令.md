@@ -13,7 +13,12 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 ```
 kubectl set image deployment/frontend www=image:v2               # 滚动更新 "frontend" Deployment 的 "www" 容器镜像
 ``` 
-
+* Context
+```
+在 Kubernetes 裡面，切換不同的 cluster 是以 context 為單位，一個 context 裡面必需要三個元件，
+分別是 User、Server、Certification。這三個東西說起來也很直觀，
+有個使用者 (User) 必須要有憑證 (Certification) 才能連到某個 Cluster (Server)。
+```
 
 
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
