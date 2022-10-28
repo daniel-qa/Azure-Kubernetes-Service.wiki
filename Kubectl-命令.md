@@ -17,5 +17,10 @@ kubectl config view
 
 ## 切換分支
 ```
-kubectl config use-context  #命令快速在叢集之間進行切換
+kubectl config get-contexts                          # display list of contexts
+kubectl config current-context                       # display the current-context
+kubectl config use-context my-cluster-name           # set the default context to my-cluster-name
+
+kubectl config set-cluster my-cluster-name           # set a cluster entry in the kubeconfig
+
 ```
