@@ -19,8 +19,8 @@ az acr list -o table
 ```
 
 
-* 分支管理
-> 查詢分支
+# Cluster 管理
+> 查詢Cluster
 ```
 kubectl config get-contexts  
 ```
