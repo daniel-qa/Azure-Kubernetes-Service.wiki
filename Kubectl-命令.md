@@ -16,6 +16,9 @@ kubectl set image deployment/frontend www=image:v2               # 滚动更新 
 kubectl set image deployment/laravel laravel=myclusterregistry.azurecr.io/sokcloud_debian_laravel:latest
 
 kubectl rollout history deployment/laravel   # 查記 rollout 歷史紀錄 
+
+kubectl rollout undo deployment/laravel    # 回滚到上次部署版本
+
 ``` 
 
 
