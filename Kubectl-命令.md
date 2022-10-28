@@ -31,5 +31,8 @@ kubectl config current-context                       # display the current-conte
 kubectl config use-context my-cluster-name           # set the default context to my-cluster-name
 
 kubectl config set-cluster my-cluster-name           # set a cluster entry in the kubeconfig
-
+```
+* 說明
+```
+要存取某個 Kubernetes 的 cluster，必須先設定好 Kubernetes 的 context，context 裡面會描述要如何存取到你的 Kubernetes 的 cluster。
 ```
