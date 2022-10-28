@@ -36,4 +36,6 @@ kubectl config set-cluster my-cluster-name           # set a cluster entry in th
 ```
 要存取某個 Kubernetes 的 cluster，必須先設定好 Kubernetes 的 context，
 context 裡面會描述要如何存取到你的 Kubernetes 的 cluster。
+當你今天有兩個 Kubernetes 的 cluster 的時候，分別是正式版的 cluster 跟測試用的 cluster，很頻繁在這兩個 cluster 作切換，
+這時候只需要分別對兩個不同的 context 就可以了，然後利用 kubectl 提供的指令，就能在不同的 cluster 作切換。
 ```
