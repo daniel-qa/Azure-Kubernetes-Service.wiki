@@ -8,6 +8,7 @@ kubectl describe pod busybox
 kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 
 ```
+https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
 ## 切換分支
 ```
