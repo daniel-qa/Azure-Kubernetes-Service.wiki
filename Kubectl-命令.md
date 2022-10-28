@@ -12,7 +12,7 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 
 ### kubectl rollout
 ```
-
+kubectl set image deployment/frontend www=image:v2               # 滚动更新 "frontend" Deployment 的 "www" 容器镜像
 ``` 
 
 
