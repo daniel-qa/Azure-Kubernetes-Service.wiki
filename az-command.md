@@ -9,6 +9,13 @@ az acr login -n myclusterregistry
 az acr login -n sokclusterregistry
 
 ```
+## 查詢 Registry
+* az acr
+```
+az acr list -o table
+
+```
+
 
 * 分支管理
 > 查詢分支
