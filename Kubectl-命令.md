@@ -10,6 +10,7 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 ```
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
+# Kubectl Config 指令集
 ## 檢查 Config 詳情
 ```
 kubectl config view
