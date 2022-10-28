@@ -1,4 +1,6 @@
-## Issue
+## Kubectl
+* [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF)
+## Azure AKS
 * [az command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
 * [az build ](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-build)
 > * [Laravel Env 環境設定檔 Rebuild](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Laravel-Env-%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A%E6%AA%94-Rebuild)
