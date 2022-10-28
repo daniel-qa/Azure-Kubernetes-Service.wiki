@@ -10,7 +10,7 @@ az acr login -n sokclusterregistry
 
 ```
 ## 查詢 Registry
-* az acr
+* [az acr](https://learn.microsoft.com/en-us/cli/azure/acr?view=azure-cli-latest)
 ```
 az acr list -o table
 
