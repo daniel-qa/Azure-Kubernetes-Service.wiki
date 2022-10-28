@@ -15,7 +15,6 @@ az aks get-credentials --resource-group IESResourceGroup --name SokCluster
 * [az acr](https://learn.microsoft.com/en-us/cli/azure/acr?view=azure-cli-latest)
 ```
 az acr list -o table
-
 ```
 
 * 列出資源群組
