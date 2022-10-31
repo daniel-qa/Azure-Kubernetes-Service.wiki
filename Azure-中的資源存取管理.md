@@ -33,3 +33,6 @@ Azure Resource Manager 要求用戶端要同時指定**訂閱**和**資源群組
 第一個控制項是經過驗證的使用者，必須提出要求。 此外，Azure Resource Manager 與[Azure Active Directory (Azure AD)](https://learn.microsoft.com/zh-tw/azure/active-directory/) 必須要有信任的關聯性，才能提供使用者身分識別功能。
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-16.png)
+
+在 Azure AD 中，可以將使用者劃分為租用戶。 租用戶是一種邏輯建構，代表通常與組織相關聯的 Azure AD 所專屬的安全執行個體。 您也可以將每個訂閱都與 Azure AD 租用戶相關聯。
+![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-17.png)
