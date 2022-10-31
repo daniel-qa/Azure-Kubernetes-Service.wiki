@@ -18,3 +18,6 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-13.png)
 
+雖然這些用戶端會使用 REST API 連線到 Resource Manager，但 Resource Manager 並不包含直接管理資源的功能。 相反地，Azure 中的大多數資源類型都有自己的[資源提供者](https://learn.microsoft.com/zh-tw/azure/azure-resource-manager/management/overview#terminology)。
+
+![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-14.png)
