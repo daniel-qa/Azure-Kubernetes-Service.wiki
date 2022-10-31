@@ -1,7 +1,7 @@
 # AKS 存取 VM DB 問題
 
 ## 相關資訊
-
+***
 * SokCluster
 
 Pod CIDR
@@ -37,3 +37,5 @@ SokratesGlobal
  SokratesGlobalnsg954
 
  -管理 port input/output
+
+***
