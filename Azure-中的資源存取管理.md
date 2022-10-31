@@ -36,3 +36,8 @@ Azure Resource Manager 要求用戶端要同時指定**訂閱**和**資源群組
 
 在 Azure AD 中，可以將使用者劃分為租用戶。 租用戶是一種邏輯建構，代表通常與組織相關聯的 Azure AD 所專屬的安全執行個體。 您也可以將每個訂閱都與 Azure AD 租用戶相關聯。
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-17.png)
+
+對於要在特定訂用帳戶中管理資源的每個用戶端要求，都需要使用者在相關聯的 Azure AD 租用戶中具有帳戶。
+
+下一個控制項會檢查使用者具有足夠權限可以提出要求。 請使用 [Azure 角色型存取控制 (Azure RBAC)](https://learn.microsoft.com/zh-tw/azure/role-based-access-control/)，為使用者指派權限。
+![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-18.png)
