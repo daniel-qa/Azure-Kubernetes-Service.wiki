@@ -41,3 +41,6 @@ Azure Resource Manager 要求用戶端要同時指定**訂閱**和**資源群組
 
 下一個控制項會檢查使用者具有足夠權限可以提出要求。 請使用 [Azure 角色型存取控制 (Azure RBAC)](https://learn.microsoft.com/zh-tw/azure/role-based-access-control/)，為使用者指派權限。
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-18.png)
+
+下一個控制項會檢查要求是否未超過 [Azure 訂閱限制](https://learn.microsoft.com/zh-tw/azure/azure-resource-manager/management/azure-subscription-service-limits)。 例如，每個訂用帳戶的資源群組上限為 980 個。 如果您在已到達限制時，收到了部署另一個資源群組的要求，即會拒絕。
+![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-20.png)
