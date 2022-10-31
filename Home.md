@@ -9,5 +9,13 @@
 
 https://learn.microsoft.com/zh-tw/azure/aks/configure-azure-cni
 
-## Azure CNI 網路
+## AKS 網路
+```
+在 AKS 中，您可以部署使用下列兩種網路模型之一的叢集：
+* Kubenet 網路
+  在部署 AKS 叢集時通常會建立並設定網路資源。
+
+* Azure Container Networking Interface (CNI) 網路
+  AKS 叢集會連線至現有的虛擬網路資源和設定。
+```
 * 在 Azure Kubernetes Service (AKS) 中設定 Azure CNI 網路
