@@ -22,6 +22,6 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-14.png)
 
-當用戶端要求管理特定資源時，Azure Resource Manager 會連線到該資源類型的資源提供者，來完成要求。 例如，如果用戶端要求要管理虛擬機器資源，Azure Resource Manager 會連線到 Microsoft.Compute 資源提供者。
+當用戶端要求管理特定資源時，Azure Resource Manager 會連線到該資源類型的資源提供者，來完成要求。 例如，如果用戶端要求要管理虛擬機器資源，Azure Resource Manager 會連線到 **Microsoft.Compute** 資源提供者。
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-15.png)
