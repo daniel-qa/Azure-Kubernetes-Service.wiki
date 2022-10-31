@@ -15,5 +15,3 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 
 下圖顯示三個用戶端：[Azure PowerShell](https://learn.microsoft.com/zh-tw/powershell/azure/)、[Azure 入口網站](https://portal.azure.com/)和[Azure CLI](https://learn.microsoft.com/zh-tw/cli/azure/)：
 
-![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-13.png)
-![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-12.png)
