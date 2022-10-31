@@ -5,3 +5,7 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 
 * 什麼是 Azure 資源群組？
 > Azure 中的每個資源都必須屬於一個[資源群組](https://learn.microsoft.com/zh-tw/azure/azure-resource-manager/management/overview#resource-groups)。 資源群組是一個邏輯容器，可將多個資源建立關聯，因此您可以根據生命週期和安全性來管理它們作為單一實體。
+
+* 什麼是 Azure 訂用帳戶？
+
+> Azure 訂用帳戶類似于資源群組，因為它是一個邏輯容器，可將資源群組及其各自的資源產生關聯。 Azure 訂閱也與 Azure Resource Manager 控制項相關聯。 瞭解[Azure Resource Manager](https://learn.microsoft.com/zh-tw/training/modules/use-azure-resource-manager/)及其與 Azure 訂用帳戶的關聯性。
