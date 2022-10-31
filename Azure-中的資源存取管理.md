@@ -21,3 +21,7 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 雖然這些用戶端會使用 REST API 連線到 Resource Manager，但 Resource Manager 並不包含直接管理資源的功能。 相反地，Azure 中的大多數資源類型都有自己的[資源提供者](https://learn.microsoft.com/zh-tw/azure/azure-resource-manager/management/overview#terminology)。
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-14.png)
+
+當用戶端要求管理特定資源時，Azure Resource Manager 會連線到該資源類型的資源提供者，來完成要求。 例如，如果用戶端要求要管理虛擬機器資源，Azure Resource Manager 會連線到 Microsoft.Compute 資源提供者。
+
+![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-15.png)
