@@ -1,4 +1,4 @@
 # 資源管理
 * [Azure 資源群組](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E4%B8%AD%E7%9A%84%E8%B3%87%E6%BA%90%E5%AD%98%E5%8F%96%E7%AE%A1%E7%90%86)
-* [Azure 角色]
+* [Azure 角色](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E4%BD%BF%E7%94%A8-Azure-%E5%85%A5%E5%8F%A3%E7%B6%B2%E7%AB%99%E6%8C%87%E6%B4%BE-Azure-%E8%A7%92%E8%89%B2)
 * Azure 原則
