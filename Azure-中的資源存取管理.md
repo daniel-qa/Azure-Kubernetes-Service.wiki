@@ -26,7 +26,7 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-15.png)
 
-Azure Resource Manager 要求用戶端要同時指定**訂閱和****資源群組的識別碼**，才能管理虛擬機器資源。
+Azure Resource Manager 要求用戶端要同時指定**訂閱**和**資源群組的識別碼**，才能管理虛擬機器資源。
 
 了解 Azure Resource Manager 的運作方式之後，即可了解如何將 Azure 訂閱與 Azure Resource Manager 控制項相關聯。 在 Azure Resource Manager 可以執行任一資源管理要求之前，請先檢閱下列一組控制項。
 
