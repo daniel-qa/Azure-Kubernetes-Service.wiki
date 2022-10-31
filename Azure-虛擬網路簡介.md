@@ -1,0 +1,1 @@
+https://learn.microsoft.com/zh-tw/training/modules/introduction-to-azure-virtual-networks/
