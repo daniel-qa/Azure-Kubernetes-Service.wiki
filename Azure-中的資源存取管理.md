@@ -25,3 +25,9 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 當用戶端要求管理特定資源時，Azure Resource Manager 會連線到該資源類型的資源提供者，來完成要求。 例如，如果用戶端要求要管理虛擬機器資源，Azure Resource Manager 會連線到 **Microsoft.Compute** 資源提供者。
 
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-15.png)
+
+Azure Resource Manager 要求用戶端要同時指定**訂閱和****資源群組的識別碼**，才能管理虛擬機器資源。
+
+了解 Azure Resource Manager 的運作方式之後，即可了解如何將 Azure 訂閱與 Azure Resource Manager 控制項相關聯。 在 Azure Resource Manager 可以執行任一資源管理要求之前，請先檢閱下列一組控制項。
+
+第一個控制項是經過驗證的使用者，必須提出要求。 此外，Azure Resource Manager 與[Azure Active Directory (Azure AD)](https://learn.microsoft.com/zh-tw/azure/active-directory/) 必須要有信任的關聯性，才能提供使用者身分識別功能。
