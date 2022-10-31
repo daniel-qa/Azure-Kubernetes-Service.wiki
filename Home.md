@@ -7,6 +7,7 @@
 ## Azure 虛擬網路( VNet)
 * [Azure 虛擬網路簡介](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E8%99%9B%E6%93%AC%E7%B6%B2%E8%B7%AF%E7%B0%A1%E4%BB%8B)
 
+https://learn.microsoft.com/zh-tw/azure/aks/configure-azure-cni
 
 ## Azure CNI 網路
-*在 Azure Kubernetes Service (AKS) 中設定 Azure CNI 網路
+* 在 Azure Kubernetes Service (AKS) 中設定 Azure CNI 網路
