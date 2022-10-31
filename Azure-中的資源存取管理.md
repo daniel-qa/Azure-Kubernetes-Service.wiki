@@ -12,3 +12,4 @@ https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/govern/resource
 ![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-11.png)
 * 什麼是 Azure Resource Manager？
 > 在 [Azure 的運作方式？](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/get-started/what-is-azure)中，您會瞭解 Azure 包含一個前端，其中包含協調 Azure 函式的服務。 其中一個服務就是 [Azure Resource Manager](https://learn.microsoft.com/zh-tw/azure/azure-resource-manager/)。 此服務裝載用於管理資源的 RESTful API 用戶端。
+![](https://learn.microsoft.com/zh-tw/azure/cloud-adoption-framework/_images/govern/design/governance-1-12.png)
