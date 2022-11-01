@@ -7,6 +7,7 @@
 ## Azure 虛擬網路( VNet)
 * [Azure 虛擬網路簡介](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E8%99%9B%E6%93%AC%E7%B6%B2%E8%B7%AF%E7%B0%A1%E4%BB%8B)
 
+*[虛擬網路對等互連](https://learn.microsoft.com/zh-tw/azure/virtual-network/virtual-network-peering-overview)
 
 ## AKS 網路
 [Azure Kubernetes Service (AKS) 中的網路概念](https://learn.microsoft.com/zh-tw/azure/aks/concepts-network)
