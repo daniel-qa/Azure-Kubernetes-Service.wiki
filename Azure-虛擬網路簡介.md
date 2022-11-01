@@ -19,3 +19,21 @@ Azure 資源可透過下列三種主要機制進行通訊：VNet、VNet 服務�
 
 * 路由傳送網路流量。 
   Azure 依預設會路由子網路、連線的虛擬網路、內部部署網路和網際網路之間的流量。 您可以實作路由表或邊界閘道協定 (BGP) 路由，以覆寫 Azure 所建立的預設路由。
+
+
+
+***
+## Azure 虛擬網路的常見問題 (FAQ)
+* 我的 VNet 中的子網路數目是否有限制？
+是。 如需詳細資訊，請參閱 [Azure 限制](https://learn.microsoft.com/zh-tw/azure/azure-resource-manager/management/azure-subscription-service-limits?toc=/azure/virtual-network/toc.json#networking-limits)。 子網路位址空間不能互相重疊。
+
+* 在這些子網路內使用 IP 位址是否有任何限制？
+是。 Azure 會針對每個子網路保留前四個和最後一個 IP 位址，總共 5 個 IP 位址。
+
+例如，192.168.1.0/24 的 IP 位址範圍具有下列保留位址：
+```
+192.168.1.0：網路位址
+192.168.1.1：Azure 保留給預設閘道
+192.168.1.2、192.168.1.3：由 Azure 保留，以將 Azure DNS IP 對應至 VNet 空間
+192.168.1.255 ：網路廣播位址。
+```
