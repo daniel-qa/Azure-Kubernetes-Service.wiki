@@ -1,3 +1,5 @@
+https://www.atcnet.com.hk/eduInfoContent_221.html
+
 ## tracert
 tracert是路由跟踪命令，用於確定 IP 數據包訪問目標所採取的路徑。在使用Tracert命令之前，我們先來簡單地介紹一下它的語法。其中最簡單也是最常用的命令格式為：
 
