@@ -62,3 +62,12 @@ Azure 資源可透過下列三種主要機制進行通訊：VNet、VNet 服務�
 * 我可以使用 VNet 將 VLAN 帶到 Azure 嗎？
 
 否。 VNet 是 Layer-3 重疊。 Azure 不支援任何 Layer-2 語意。
+
+* 我可以針對 VNet 中的預設閘道進行 Ping 嗎？
+
+不會。 Azure 提供的預設閘道不會回應 Ping。
+
+但您可以在 VNet 中使用 Ping 來檢查 VM 之間的連線能力並進行疑難排解。
+
+我可以使用 tracert 來診斷連線嗎？
+是。
