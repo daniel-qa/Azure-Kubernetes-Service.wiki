@@ -70,4 +70,6 @@ Azure 資源可透過下列三種主要機制進行通訊：VNet、VNet 服務�
 但您可以在 VNet 中使用 Ping 來檢查 VM 之間的連線能力並進行疑難排解。
 
 * 我可以使用 tracert 來診斷連線嗎？
+
 是。
+[tracert](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/ping%E3%80%81arp%E3%80%81tracert%E3%80%81route%E9%80%99%E5%9B%9B%E5%A4%A7%E5%91%BD%E4%BB%A4%E7%9A%84%E8%A9%B3%E7%B4%B0%E7%94%A8%E6%B3%95#tracert)
