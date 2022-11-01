@@ -12,6 +12,10 @@
 [Azure Kubernetes Service (AKS) 中的網路概念](https://learn.microsoft.com/zh-tw/azure/aks/concepts-network)
 
 ```
+Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不過，各有其優缺點。
+```
+
+```
 在 AKS 中，您可以部署使用下列兩種網路模型之一的叢集：
 * Kubenet 網路
   在部署 AKS 叢集時通常會建立並設定網路資源。
