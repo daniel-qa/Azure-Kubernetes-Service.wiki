@@ -9,6 +9,8 @@
 
 
 ## AKS 網路
+[Azure Kubernetes Service (AKS) 中的網路概念](https://learn.microsoft.com/zh-tw/azure/aks/concepts-network)
+
 ```
 在 AKS 中，您可以部署使用下列兩種網路模型之一的叢集：
 * Kubenet 網路
