@@ -59,3 +59,5 @@ Azure 資源可透過下列三種主要機制進行通訊：VNet、VNet 服務�
 192.168.1.2、192.168.1.3：由 Azure 保留，以將 Azure DNS IP 對應至 VNet 空間
 192.168.1.255 ：網路廣播位址。
 ```
+* 我可以使用 VNet 將 VLAN 帶到 Azure 嗎？
+否。 VNet 是 Layer-3 重疊。 Azure 不支援任何 Layer-2 語意。
