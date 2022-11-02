@@ -11,7 +11,7 @@ Docker 橋接器 CIDR
 
 ```
 
-*mysql-svc 
+* mysql-svc 
 
  cluster ip : 10.0.102.114
 
