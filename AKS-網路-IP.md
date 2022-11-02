@@ -10,9 +10,6 @@ Docker 橋接器 CIDR
 172.17.0.1/16
 
 ```
-* cluster ip
+* cluster ip : 10.0.102.114 : mysql-svc 
 
-10.0.102.114 : mysql-svc 
-
-* pod ip 
-10.244.0.28 
+* pod ip : 10.244.0.28 
