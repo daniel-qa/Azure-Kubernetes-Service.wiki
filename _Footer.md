@@ -1,5 +1,7 @@
 ## Kubectl
 * [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF)
+> * [更新資源]()
+
 ## Azure AKS
 * [AZ command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
 * [AZ build ](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-build)
