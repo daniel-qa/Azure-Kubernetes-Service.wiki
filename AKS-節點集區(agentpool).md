@@ -7,5 +7,3 @@
 請參閱 [Azure Kubernetes Service (AKS) 中的配額、虛擬機器大小限制及區域可用性](https://learn.microsoft.com/zh-tw/azure/aks/quotas-skus-regions)。
 
 
-
-[Azure 中的虛擬機器大小](https://learn.microsoft.com/zh-tw/azure/virtual-machines/sizes)
