@@ -28,4 +28,4 @@ Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不�
 
 ## AKS 節點集區(agentpool)
 
-## [Azure 負載測試]()
+## [Azure 負載測試](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E8%B2%A0%E8%BC%89%E6%B8%AC%E8%A9%A6)
