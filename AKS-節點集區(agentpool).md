@@ -7,4 +7,5 @@
 請參閱 [Azure Kubernetes Service (AKS) 中的配額、虛擬機器大小限制及區域可用性](https://learn.microsoft.com/zh-tw/azure/aks/quotas-skus-regions)。
 
 * vcpu 資源
-[Standard_DS2_v2](https://learn.microsoft.com/zh-tw/azure/virtual-machines/dv2-dsv2-series#dsv2-series)
+
+ [Standard_DS2_v2](https://learn.microsoft.com/zh-tw/azure/virtual-machines/dv2-dsv2-series#dsv2-series)
