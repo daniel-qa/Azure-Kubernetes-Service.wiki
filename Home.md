@@ -26,6 +26,6 @@ Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不�
 * 在 Azure Kubernetes Service (AKS) 中設定 Azure CNI 網路
   https://learn.microsoft.com/zh-tw/azure/aks/configure-azure-cni
 
-## AKS 節點集區(agentpool)
+## AKS 節點集區(agentpool) [#](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/AKS-%E7%AF%80%E9%BB%9E%E9%9B%86%E5%8D%80(agentpool))
 
 ## [Azure 負載測試](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E8%B2%A0%E8%BC%89%E6%B8%AC%E8%A9%A6)
