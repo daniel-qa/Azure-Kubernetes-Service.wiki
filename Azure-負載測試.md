@@ -12,4 +12,4 @@
 
 ![](https://learn.microsoft.com/zh-tw/azure/load-testing/media/overview-what-is-azure-load-testing/azure-load-testing-architecture.svg)
 
-## 快速入門：使用 Azure 負載測試預覽建立和執行負載測試
+## 快速入門：使用 Azure 負載測試預覽建立和執行負載測試 [#](https://learn.microsoft.com/zh-tw/azure/load-testing/quickstart-create-and-run-load-test)
