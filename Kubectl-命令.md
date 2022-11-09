@@ -9,7 +9,7 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 ```
 ## 查看和查找资源 [#](https://kubernetes.io/zh-cn/docs/reference/kubectl/cheatsheet/#viewing-finding-resources)
 
-*  查看 Node 資源(  cpu / memory 使用率)
+*  查看 Node 資源 (  cpu / memory 使用率)
 ```
  kubectl describe nodes my-node
 
