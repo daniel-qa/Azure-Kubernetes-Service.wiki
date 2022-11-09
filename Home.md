@@ -1,6 +1,5 @@
 ## 資源管理
 * [Azure 資源群組](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E4%B8%AD%E7%9A%84%E8%B3%87%E6%BA%90%E5%AD%98%E5%8F%96%E7%AE%A1%E7%90%86)
-> * [虛擬機器等級](https://learn.microsoft.com/zh-tw/azure/virtual-machines/dv2-dsv2-series) Standard_DS2_v2
 * [Azure 角色](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E4%BD%BF%E7%94%A8-Azure-%E5%85%A5%E5%8F%A3%E7%B6%B2%E7%AB%99%E6%8C%87%E6%B4%BE-Azure-%E8%A7%92%E8%89%B2) 
 * Azure 原則
 
@@ -29,6 +28,7 @@ Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不�
 
 ## AKS 節點集區(agentpool) [#](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/AKS-%E7%AF%80%E9%BB%9E%E9%9B%86%E5%8D%80(agentpool))
 * Node 資源分配
+> * [虛擬機器 Standard_DS2_v2 ](https://learn.microsoft.com/zh-tw/azure/virtual-machines/dv2-dsv2-series) 
 ```
 以 Standard_DS2_v2 為例，有2個 vcpu，
 有兩個 node ，則每個 node 分得一個 vcpu, 
