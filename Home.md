@@ -28,7 +28,7 @@ Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不�
   https://learn.microsoft.com/zh-tw/azure/aks/configure-azure-cni
 
 ## AKS 節點集區(agentpool) [#](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/AKS-%E7%AF%80%E9%BB%9E%E9%9B%86%E5%8D%80(agentpool))
-* 
+* Node 資源分配
 ```
 以 Standard_DS2_v2 為例，有2個 vcpu，
 有兩個 node ，則每個 node 分得一個 vcpu, 
