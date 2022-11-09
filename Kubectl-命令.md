@@ -1,4 +1,10 @@
 # Basic Commands
+* 拷貝檔案
+> 要注意，預設為 workdir
+```
+kubectl cp  laravel-7c56d657f7-zg467:readme.md /opt/tmp/test.txt
+
+```
 * 查詢 POD
 ```
 kubectl describe pod busybox
