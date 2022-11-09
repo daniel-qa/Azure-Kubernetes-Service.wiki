@@ -3,7 +3,7 @@
 > 要注意，預設為 workdir
 ```
 kubectl cp  laravel-7c56d657f7-zg467:readme.md /opt/tmp/test.txt
-
+kubectl cp  laravel-7c56d657f7-zg467:.env /opt/tmp/.env
 ```
 * 查詢 POD
 ```
