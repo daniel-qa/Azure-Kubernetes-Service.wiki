@@ -51,6 +51,9 @@
  * [kubernetes pod间通信,跨namespace互访]()
 
 * [Service](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Service)  
+ * [Multip Port](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Service#multip-port)
+
+
 ## Demo
 * [phpmyadmin](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/phpmyadmin/phpmyadmin.yaml)
 * [HPA](https://github.com/daniel-qa/Azure-Kubernetes-Service/blob/main/Demo/HPA/hpmyadmin-hpa.yml)
