@@ -8,6 +8,10 @@ https://blog.miniasp.com/post/2019/04/17/Convert-PFX-and-CER-format-using-OpenSS
 
 1.產生 伺服器憑證檔 ( server.cer )
 
+> 命令提示字元 (Windows)
+```
+openssl pkcs12 -in server.pfx -nokeys -password "pass:vEryComPleXPw" -out - 2>nul | openssl x509 -out server.crt
+```
 > Linux Shell 環境
 ```
 openssl pkcs12 -in server.pfx -nokeys -password "pass:vEryComPleXPw" -out - 2>/dev/null | openssl x509 -out server.crt
