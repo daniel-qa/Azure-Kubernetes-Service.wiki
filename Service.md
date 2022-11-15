@@ -1,5 +1,28 @@
 https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applications-service/
 
+# Multip port
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-name
+spec:
+  ports:
+  - name: http
+    port: 80
+    targetPort: 80
+  - name: https
+    port: 443
+    targetPort: 443
+  - name: something
+    port: 6001
+    targetPort: 6001
+  selector:
+    app: app-label
+  type: LoadBalancer
+```
+
+
 # Service 
 
 > 透過 **- name: http** 來綁定 Service 的 port
