@@ -27,7 +27,7 @@ Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不�
   https://learn.microsoft.com/zh-tw/azure/aks/configure-azure-cni
 
 ### SSL 憑證 [#](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/create-pfx-certificate-profiles)
-* [Configuration Manager中的憑證設定檔簡介]()
+* [Configuration Manager中的憑證設定檔簡介](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Configuration-Manager%E4%B8%AD%E7%9A%84%E6%86%91%E8%AD%89%E8%A8%AD%E5%AE%9A%E6%AA%94%E7%B0%A1%E4%BB%8B)
 ## AKS 節點集區(agentpool) [#](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/AKS-%E7%AF%80%E9%BB%9E%E9%9B%86%E5%8D%80(agentpool))
 * Node 資源分配
 > * [虛擬機器 Standard_DS2_v2 ](https://learn.microsoft.com/zh-tw/azure/virtual-machines/dv2-dsv2-series) 
