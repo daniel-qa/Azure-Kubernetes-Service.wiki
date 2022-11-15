@@ -12,5 +12,5 @@ https://learn.microsoft.com/zh-tw/mem/configmgr/protect/deploy-use/introduction-
 
 * 個人資訊交換 (.pfx)：要求裝置或使用者的 .pfx (也稱為 PKCS #12) 憑證。 建立 PFX 憑證設定檔的方法有兩種：
 
-從現有[憑證匯入認證](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/import-pfx-certificate-profiles)
-[定義用來處理要求的憑證發行](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/create-pfx-certificate-profiles) 機構單位
+>　從現有[憑證匯入認證](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/import-pfx-certificate-profiles)
+＞　[定義用來處理要求的憑證發行](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/create-pfx-certificate-profiles) 機構單位
