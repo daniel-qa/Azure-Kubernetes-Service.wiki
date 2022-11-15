@@ -13,3 +13,8 @@ https://blog.miniasp.com/post/2019/04/17/Convert-PFX-and-CER-format-using-OpenSS
 openssl pkcs12 -in server.pfx -nokeys -password "pass:vEryComPleXPw" -out - 2>/dev/null | openssl x509 -out server.crt
 
 ```
+
+2.產生 私密金鑰檔 ( server.key )
+```
+openssl pkcs12 -in server.pfx -nocerts -password "pass:vEryComPleXPw" -nodes -out server.key
+```
