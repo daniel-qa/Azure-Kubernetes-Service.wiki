@@ -2,9 +2,8 @@ https://learn.microsoft.com/zh-tw/mem/configmgr/protect/deploy-use/introduction-
 
 # Configuration Manager中的憑證設定檔簡介 
 
-憑證設定檔有三種類型：
+> 憑證設定檔有三種類型：
 
-```
 * 信任的 CA 憑證：部署受信任的根 CA 或中繼 CA 憑證。 當裝置必須驗證服務器時，這些憑證會形成信任鏈結。
 
 * 簡單的憑證註冊通訊協定 (SCEP)：使用 SCEP 通訊協定要求裝置或使用者的憑證。 在執行 R2 或更新版本的伺服器上，此類型需要網路裝置註冊服務 (NDES Windows Server 2012) 角色。
@@ -13,6 +12,5 @@ https://learn.microsoft.com/zh-tw/mem/configmgr/protect/deploy-use/introduction-
 
 * 個人資訊交換 (.pfx)：要求裝置或使用者的 .pfx (也稱為 PKCS #12) 憑證。 建立 PFX 憑證設定檔的方法有兩種：
 
-```
 從現有[憑證匯入認證](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/import-pfx-certificate-profiles)
 [定義用來處理要求的憑證發行](https://learn.microsoft.com/zh-tw/mem/configmgr/mdm/deploy-use/create-pfx-certificate-profiles) 機構單位
