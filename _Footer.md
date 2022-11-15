@@ -51,7 +51,7 @@
  * [kubernetes pod间通信,跨namespace互访]()
 
 * [Service](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Service)  
- * [Multip Port](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Service#multip-port)
+> * [Multip Port](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Service#multip-port)
 
 
 ## Demo
