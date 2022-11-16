@@ -16,14 +16,6 @@ openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
 * 系統將提示您輸入導入密碼和 PEM 密碼短語。
 
 ```
-
-下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
-```
-penssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key
-```
-
-
-
  Enter Import Password:
  Enter PEM pass phrase:
  Verifying - Enter PEM pass phrase:
@@ -31,3 +23,9 @@ penssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key
 [最初從 Azure下載](https://docs.microsoft.com/en-us/azure/app-service/configure-ssl-certificate?tabs=apex%2Cportal#export-certificate)證書時，導入密碼默認為空，如此處所示。
 
 必須設置，PEM pass phrase不能留空。設置密碼短語並再次輸入以驗證它。
+
+
+下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
+```
+penssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key
+```
