@@ -5,7 +5,7 @@
 ## 提取密鑰 (.key) 和證書 (.pem) - *NIX 終端
 
 
-運行以下命令以提取證書：
+### 2. 運行以下命令以提取證書：
 ```
 openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -nocerts -out <yourExtractedPem>.pem
 
