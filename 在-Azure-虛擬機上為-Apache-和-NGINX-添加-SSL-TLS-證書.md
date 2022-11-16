@@ -1,1 +1,5 @@
 # 在 Azure 虛擬機上為 Apache 和 NGINX 添加 SSL/TLS 證書
+
+> 已預設匯出正確的 pfx 憑證檔
+
+## 提取密鑰 (.key) 和證書 (.pem) - *NIX 終端
