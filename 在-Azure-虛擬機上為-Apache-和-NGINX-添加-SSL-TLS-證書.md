@@ -36,6 +36,8 @@ openssl rsa -in server.pem -out server.key
 ```
 openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -clcerts -nokeys -out <serverCert>.pem
 
+openssl pkcs12 -in corekeyvaultjp.pfx -clcerts -nokeys -out serverCert.pem
+
 ```
 
 ### 5. 您總共應該有 4 個文件，我們需要將其中 2 個文件帶到我們的虛擬機中。
