@@ -75,3 +75,9 @@ ssl_certificate_key /etc/ssl/private/<yourKey>.key;
 #
 # include snippets/snakeoil.conf;
 ```
+
+```
+ssl_certificate /etc/ssl/certs/serverCert.pem;
+ssl_certificate_key /etc/ssl/private/server.key;
+
+```
