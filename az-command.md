@@ -32,7 +32,7 @@ kubectl describe pod  mysql2-cc8744d5-2p2pl -n default-1660536780924
 kubectl get pod -A 
 ```
 
-* 查看資源情況
+## 查看資源情況
 ```
 1、 查询node 资源情况 
 
