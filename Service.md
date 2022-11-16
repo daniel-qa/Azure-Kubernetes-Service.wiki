@@ -1,6 +1,25 @@
 https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applications-service/
 
 # Multip port
+* ex1
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: laravel
+spec:
+  type: LoadBalancer
+  ports:
+  - name: http
+    port: 80
+    targetPort: 80
+  - name: https
+    port: 443
+    targetPort: 443
+  selector:
+    app: laravel
+```
+* ex2
 ```
 apiVersion: v1
 kind: Service
