@@ -1,7 +1,9 @@
-https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applications-service/
+tps://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applications-service/
 
 # Multip port
+
 * ex1
+```
 ---
 apiVersion: v1
 kind: Service
@@ -19,7 +21,8 @@ spec:
   selector:
     app: laravel
 ```
-* ex2
+
+* ex2 
 ```
 apiVersion: v1
 kind: Service
