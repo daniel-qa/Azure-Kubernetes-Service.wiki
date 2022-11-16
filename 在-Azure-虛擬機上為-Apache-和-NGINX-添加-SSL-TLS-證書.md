@@ -8,6 +8,7 @@
 運行以下命令以提取證書：
 ```
 openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -nocerts -out <yourExtractedPem>.pem
+
 openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
 ```
 
@@ -26,5 +27,6 @@ openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
 下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
 ```
 openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key
+
 openssl rsa -in server.pem -out server.key
 ```
