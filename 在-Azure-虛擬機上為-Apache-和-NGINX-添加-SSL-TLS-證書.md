@@ -47,3 +47,5 @@ openssl pkcs12 -in corekeyvaultjp.pfx -clcerts -nokeys -out serverCert.pem
 <yourNewKey>.key（我們解密.key自<yourExtractedPem>.pem）
 <serverCert>.pem（我們從中提取的證書<yourDownloadedKeyVaultCert>.pfx）
 ```
+
+我們需要將<yourNewKey>.key和<serverCert>.pem帶到虛擬機。
