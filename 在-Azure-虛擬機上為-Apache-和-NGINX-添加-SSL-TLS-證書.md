@@ -16,6 +16,14 @@ openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
 * 系統將提示您輸入導入密碼和 PEM 密碼短語。
 
 ```
+
+下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
+```
+penssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key
+```
+
+
+
  Enter Import Password:
  Enter PEM pass phrase:
  Verifying - Enter PEM pass phrase:
