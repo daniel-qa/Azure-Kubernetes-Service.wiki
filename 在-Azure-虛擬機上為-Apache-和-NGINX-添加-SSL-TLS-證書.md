@@ -24,7 +24,7 @@ openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
 必須設置，PEM pass phrase不能留空。設置密碼短語並再次輸入以驗證它。
 
 
-下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
+### 3.下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
 ```
 openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key
 
