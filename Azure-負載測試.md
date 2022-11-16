@@ -13,3 +13,22 @@
 ![](https://learn.microsoft.com/zh-tw/azure/load-testing/media/overview-what-is-azure-load-testing/azure-load-testing-architecture.svg)
 
 ## 快速入門：使用 Azure 負載測試預覽建立和執行負載測試 [#](https://learn.microsoft.com/zh-tw/azure/load-testing/quickstart-create-and-run-load-test)
+
+## 計價說明
+```
+
+虛擬使用者時數 (VUH) 額外使用量是怎麼計算
+
+1. VUH, 計算的顆粒為分鐘
+
+50 虛擬使用者時數 (VUH)
+
+等同於 1000 人，使用3分鐘
+
+1000 X 3 = = 3,000 個虛擬使用者分鐘
+
+3,000 個虛擬使用者分鐘 / 每小時 60 分鐘 = 50 個虛擬使用者小時
+
+
+
+```
