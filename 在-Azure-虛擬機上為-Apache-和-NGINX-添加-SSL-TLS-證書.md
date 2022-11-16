@@ -9,7 +9,7 @@
 ```
 openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -nocerts -out <yourExtractedPem>.pem
 
-openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
+openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out extractedPem.pem
 ```
 
 * 系統將提示您輸入導入密碼和 PEM 密碼短語。
