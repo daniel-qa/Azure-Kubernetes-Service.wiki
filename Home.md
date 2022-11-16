@@ -3,6 +3,8 @@
 * [Azure 角色](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E4%BD%BF%E7%94%A8-Azure-%E5%85%A5%E5%8F%A3%E7%B6%B2%E7%AB%99%E6%8C%87%E6%B4%BE-Azure-%E8%A7%92%E8%89%B2) 
 * Azure 原則
 
+* [查看資源情況](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command#%E6%9F%A5%E7%9C%8B%E8%B3%87%E6%BA%90%E6%83%85%E6%B3%81)
+
 ## Azure 虛擬網路( VNet)
 * [Azure 虛擬網路簡介](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E8%99%9B%E6%93%AC%E7%B6%B2%E8%B7%AF%E7%B0%A1%E4%BB%8B)
 
