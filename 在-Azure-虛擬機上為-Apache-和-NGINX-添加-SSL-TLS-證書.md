@@ -10,5 +10,5 @@
 openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -nocerts -out <yourExtractedPem>.pem
 ```
 ```
-openssl pkcs12 -in corekeyvaultjp-teammodelos8a1ca917-a005-4987-808c-d8c88590e726-20221116.pfx.pfx -nocerts -out server.pem
+openssl pkcs12 -in corekeyvaultjp.pfx.pfx -nocerts -out server.pem
 ```
