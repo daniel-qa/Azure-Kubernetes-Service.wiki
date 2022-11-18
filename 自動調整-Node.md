@@ -4,3 +4,12 @@ https://learn.microsoft.com/zh-tw/azure/aks/cluster-autoscaler
 # 自動調整 Node
 
 ![](https://learn.microsoft.com/zh-tw/azure/aks/media/autoscaler/cluster-autoscaler.png)
+
+
+```
+一般會由  hpa 先進行 pod 的擴容，
+pod pending ，等待 node 分配資源
+
+此時，node 會進行增加，再分配資源給 pod
+
+```
