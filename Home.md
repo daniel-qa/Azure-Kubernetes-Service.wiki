@@ -48,6 +48,6 @@ Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不�
 節點集區 agentpool ，代表實際的vm機器，例如 Standard_DS2_v2，
 調整節點集區 agentpool 可設定有多少機器可以使用(可設自動調整)
 ```
-* 自動調整 Node [#](https://learn.microsoft.com/zh-tw/azure/aks/cluster-autoscaler)
+* [自動調整 Node](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4-Node) [#](https://learn.microsoft.com/zh-tw/azure/aks/cluster-autoscaler)
 
 ## [Azure 負載測試](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Azure-%E8%B2%A0%E8%BC%89%E6%B8%AC%E8%A9%A6)
