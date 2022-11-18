@@ -13,3 +13,8 @@ pod pending ，等待 node 分配資源
 此時，node 會進行增加，再分配資源給 pod
 
 ```
+
+# 手動調整 Node
+```
+az aks scale --resource-group myResourceGroup --name myAKSCluster --node-count 3
+```
