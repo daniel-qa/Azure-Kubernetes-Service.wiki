@@ -1,5 +1,4 @@
 ## Kubectl
-* [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF)
 * [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4)
 
 > * [更新資源](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E6%9B%B4%E6%96%B0%E8%B3%87%E6%BA%90)
