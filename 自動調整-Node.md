@@ -2,7 +2,7 @@ https://learn.microsoft.com/zh-tw/azure/aks/cluster-autoscaler
 
 
 # 自動調整 Node
-
+> 若要變更節點計數，請使用 [az aks update](https://learn.microsoft.com/zh-tw/cli/azure/aks#az-aks-update) 命令
 ```
 az aks update \
   --resource-group myResourceGroup \
