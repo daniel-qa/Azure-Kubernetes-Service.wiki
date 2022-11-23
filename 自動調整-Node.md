@@ -3,6 +3,15 @@ https://learn.microsoft.com/zh-tw/azure/aks/cluster-autoscaler
 
 # 自動調整 Node
 
+```
+az aks update \
+  --resource-group myResourceGroup \
+  --name myAKSCluster \
+  --update-cluster-autoscaler \
+  --min-count 1 \
+  --max-count 5
+```
+
 ![](https://learn.microsoft.com/zh-tw/azure/aks/media/autoscaler/cluster-autoscaler.png)
 
 
