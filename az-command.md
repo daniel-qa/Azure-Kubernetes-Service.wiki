@@ -29,8 +29,6 @@ az cloud set --name AzureChinaCloud
 ```
 * 登入 registry
 ```
-az acr login -n myclusterregistry
-
 az acr login -n sokclusterregistry
 ```
 * 新增 Cluster
