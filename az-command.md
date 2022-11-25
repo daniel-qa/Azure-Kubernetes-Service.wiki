@@ -2,7 +2,7 @@ https://docs.microsoft.com/zh-tw/cli/azure/group?view=azure-cli-latest
 https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-login
 * 登入
 ```
-az login
+[az login](https://learn.microsoft.com/zh-tw/cli/azure/authenticate-azure-cli) 
 az acr login -n myclusterregistry
 
 az acr login -n sokclusterregistry
