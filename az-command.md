@@ -6,6 +6,21 @@ https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-logi
 
 az login -u **username** -p **password**
 
+# 查詢哪一個雲
+```
+az cloud list --output table
+```
+```
+akscn@rd:~$ az cloud list --output table
+IsActive    Name               Profile
+----------  -----------------  ---------
+True        AzureCloud         latest
+False       AzureChinaCloud    latest
+False       AzureUSGovernment  latest
+False       AzureGermanCloud   latest
+
+```
+
 ```
 az acr login -n myclusterregistry
 
