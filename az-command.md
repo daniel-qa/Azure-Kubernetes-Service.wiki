@@ -4,7 +4,7 @@ https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-logi
 
 [az login](https://learn.microsoft.com/zh-tw/cli/azure/authenticate-azure-cli) 
 
-az login -u <username> -p <password>
+az login -u **username** -p **password**
 
 ```
 az acr login -n myclusterregistry
