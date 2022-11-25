@@ -6,7 +6,7 @@ https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-logi
 
 az login -u **username** -p **password**
 
-# 查詢哪一個雲
+* 查詢哪一個雲
 ```
 az cloud list --output table
 ```
@@ -18,6 +18,11 @@ True        AzureCloud         latest
 False       AzureChinaCloud    latest
 False       AzureUSGovernment  latest
 False       AzureGermanCloud   latest
+```
+* 切換使用中的雲端
+
+```
+az cloud set --name AzureChinaCloud
 ```
 
 ```
