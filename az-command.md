@@ -4,8 +4,11 @@ https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-logi
 
 [az login](https://learn.microsoft.com/zh-tw/cli/azure/authenticate-azure-cli) 
 
-az login -u **username** -p **password**
-
+如果没有可用的 Web 浏览器或 Web 浏览器无法打开，请使用带有
+“az login --use-device-code”的设备代码流。
+```
+az login --use-device-code
+```
 * 查詢哪一個雲
 ```
 az cloud list --output table
