@@ -11,7 +11,7 @@
 * [虛擬網路對等互連](https://learn.microsoft.com/zh-tw/azure/virtual-network/virtual-network-peering-overview)
 * [建立、變更或刪除虛擬網路對等互連](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%BB%BA%E7%AB%8B%E3%80%81%E8%AE%8A%E6%9B%B4%E6%88%96%E5%88%AA%E9%99%A4%E8%99%9B%E6%93%AC%E7%B6%B2%E8%B7%AF%E5%B0%8D%E7%AD%89%E4%BA%92%E9%80%A3)
 ## AKS 網路
-* [Kubenet 限制與考量]() 
+* [Kubenet 限制與考量](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubenet-%E9%99%90%E5%88%B6%E8%88%87%E8%80%83%E9%87%8F) 
 
 ```
 Kubenet 和 Azure CNI 都會為您的 AKS 叢集提供網路連線能力。 不過，各有其優缺點。
