@@ -24,7 +24,7 @@ False       AzureGermanCloud   latest
 ```
 az cloud set --name AzureChinaCloud
 ```
-
+* 登入 registry
 ```
 az acr login -n myclusterregistry
 
