@@ -40,14 +40,17 @@ kubectl config view
 ```
 az acr login -n sokclusterregistry
 ```
-* 新增 Cluster
-```
-az aks get-credentials --resource-group IESResourceGroup --name SokCluster
-```
+
 ## 查詢 Registry
 * [az acr](https://learn.microsoft.com/en-us/cli/azure/acr?view=azure-cli-latest)
 ```
 az acr list -o table
+```
+* 測試 push image 
+```
+docker pull mcr.microsoft.com/hello-world
+docker tag mcr.microsoft.com/hello-world <login-server>/hello-world:v1
+docker push <login-server>/hello-world:v1
 ```
 
 * 列出資源群組
