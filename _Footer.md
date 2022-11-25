@@ -1,7 +1,12 @@
-## Kubectl
+## Kubernetes
+### kubectl
 * [Kubectl 命令](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4)
 
 > * [更新資源](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E6%9B%B4%E6%96%B0%E8%B3%87%E6%BA%90)
+
+### 網路
+[Azure Kubernetes Service (AKS) 中的網路概念](https://learn.microsoft.com/zh-tw/azure/aks/concepts-network)
+
 
 ## Azure AKS
 * [AZ command](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/az-command) 
