@@ -30,9 +30,11 @@ az cloud set --name AzureChinaCloud
 * 設定 Cluster 存取權限 ［#］（https://learn.microsoft.com/zh-tw/azure/aks/control-kubeconfig-access#get-and-verify-the-configuration-information）
 ```
 az aks get-credentials --resource-group IESResourceGroup --name SokCluster --admin
-
 ```
-
+* 顯示已套用管理員組態資訊
+```
+kubectl config view
+```
 
 * 登入 registry
 ```
