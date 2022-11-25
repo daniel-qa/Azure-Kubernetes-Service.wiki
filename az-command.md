@@ -18,7 +18,6 @@ True        AzureCloud         latest
 False       AzureChinaCloud    latest
 False       AzureUSGovernment  latest
 False       AzureGermanCloud   latest
-
 ```
 
 ```
