@@ -42,6 +42,10 @@ kubectl rollout undo deployment/laravel    # 回滚到上次部署版本
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
 
 # Kubectl Config 指令集
+* 查看 config 指令集
+```
+kubectl config
+```
 ## 檢查 Config 詳情
 ```
 kubectl config view
