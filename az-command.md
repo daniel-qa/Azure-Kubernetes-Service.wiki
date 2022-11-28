@@ -38,6 +38,7 @@ az aks get-credentials --resource-group IESResourceGroup --name SokCluster --adm
 ```
 kubectl config view
 ```
+* [切換 Cluster](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E5%88%87%E6%8F%9B-cluster)
 
 * 登入 registry
 ```
