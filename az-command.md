@@ -28,6 +28,9 @@ False       AzureGermanCloud   latest
 az cloud set --name AzureChinaCloud
 ```
 * 設定 Cluster 存取權限 [#](https://learn.microsoft.com/zh-tw/azure/aks/control-kubeconfig-access#get-and-verify-the-configuration-information)
+                           
+https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest#az-aks-get-credentials
+
 ```
 az aks get-credentials --resource-group IESResourceGroup --name SokCluster --admin
 ```
