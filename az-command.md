@@ -32,6 +32,8 @@ az cloud set --name AzureChinaCloud
 https://learn.microsoft.com/en-us/cli/azure/aks?view=azure-cli-latest#az-aks-get-credentials
 
 ```
+az aks get-credentials --resource-group IESResourceGroup --name SokCluster
+
 az aks get-credentials --resource-group IESResourceGroup --name SokCluster --admin
 ```
 * 顯示已套用管理員組態資訊
