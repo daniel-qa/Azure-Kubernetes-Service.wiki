@@ -41,6 +41,12 @@ az aks get-credentials --resource-group IESResourceGroup --name SokCluster --adm
 ```
 az aks get-credentials --resource-group “您的資源群組” --name “您的 AKS 叢集名稱” --file ~/.kube/您自定義的 Config 名稱
 ```
+* 一般預設的 config 檔案位置
+```
+~/.kube/config
+/root/.kube/config
+```
+
 
 * 顯示已套用管理員組態資訊
 ```
