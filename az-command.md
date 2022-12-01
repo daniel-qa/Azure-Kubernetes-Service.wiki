@@ -36,6 +36,12 @@ az aks get-credentials --resource-group IESResourceGroup --name SokCluster
 
 az aks get-credentials --resource-group IESResourceGroup --name SokCluster --admin
 ```
+* 避免覆蓋
+> 避免被覆蓋，可以使用 --file 的參數，如下所示：
+```
+az aks get-credentials --resource-group “您的資源群組” --name “您的 AKS 叢集名稱” --file ~/.kube/您自定義的 Config 名稱
+```
+
 * 顯示已套用管理員組態資訊
 ```
 kubectl config view
