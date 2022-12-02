@@ -1,5 +1,7 @@
 https://docs.microsoft.com/zh-tw/cli/azure/group?view=azure-cli-latest
 https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-login
+*[安裝 Azure CLI](安裝 Azure CLI)
+
 * 登入
 
 [az login](https://learn.microsoft.com/zh-tw/cli/azure/authenticate-azure-cli) 
