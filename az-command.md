@@ -81,7 +81,7 @@ docker push <login-server>/hello-world:v1
 # Attach using acr-name
 az aks update -n myAKSCluster -g myResourceGroup --attach-acr <acr-name>
 
-az aks update -n SokCluster -g IESResourceGroup --attach-acr sokclusterregistry.azurecr.cn
+az aks update -n SokCluster -g IESResourceGroup --attach-acr sokclusterregistry
 ```
 ```
 # Attach using acr-resource-id
