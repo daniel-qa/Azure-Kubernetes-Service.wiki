@@ -2,7 +2,10 @@ https://docs.microsoft.com/zh-tw/cli/azure/group?view=azure-cli-latest
 https://docs.microsoft.com/zh-tw/cli/azure/acr?view=azure-cli-latest#az-acr-login
 
 * [安裝 Azure CLI](https://learn.microsoft.com/zh-tw/cli/azure/install-azure-cli-linux?pivots=apt#option-1-install-with-one-command)
-
+* 安裝 kubectl
+```
+az aks install-cli
+```
 * 登入
 
 [az login](https://learn.microsoft.com/zh-tw/cli/azure/authenticate-azure-cli) 
