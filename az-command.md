@@ -76,6 +76,16 @@ docker pull mcr.microsoft.com/hello-world
 docker tag mcr.microsoft.com/hello-world <login-server>/hello-world:v1
 docker push <login-server>/hello-world:v1
 ```
+## [設定現有 AKS 叢集的 ACR 整合](https://learn.microsoft.com/zh-tw/azure/aks/cluster-container-registry-integration?tabs=azure-cli#configure-acr-integration-for-existing-aks-clusters)
+```
+# Attach using acr-name
+az aks update -n myAKSCluster -g myResourceGroup --attach-acr <acr-name>
+
+# Attach using acr-resource-id
+az aks update -n myAKSCluster -g myResourceGroup --attach-acr <acr-resource-id>
+
+```
+
 
 * 列出資源群組
 ```
