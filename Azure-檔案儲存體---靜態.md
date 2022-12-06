@@ -1,4 +1,5 @@
 https://learn.microsoft.com/zh-tw/azure/aks/azure-files-volume
+https://learn.microsoft.com/en-us/azure/aks/azure-files-volume
 
 ## 前置作業
 要先創建 azure-secret，在 PV 中會需要設定
