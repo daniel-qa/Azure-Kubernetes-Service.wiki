@@ -1,5 +1,13 @@
 https://learn.microsoft.com/zh-tw/azure/aks/azure-files-volume
 
+## 前置作業
+要先創建 azure-secret，在 PV 中會需要設定
+```
+nodeStageSecretRef:
+      name: azure-secret
+      namespace: default
+```
+
 ## 創建靜態  PVC -> 檔案共用  
 
 1. PV 指定 share name
