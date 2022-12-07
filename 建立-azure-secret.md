@@ -2,6 +2,17 @@ https://learn.microsoft.com/zh-tw/azure/aks/azure-files-volume#create-a-kubernet
 
 # 建立 Kubernetes 祕密
 
+> 使用現在資源群組和儲存體帳戶的情況
+> 只要先取得 storage key，kubectl create secret 後面參數就接實際資源和帳戶名稱
+
+```
+STORAGE_KEY=$(az storage account keys list --resource-group IESResourceGroup --account-name iesnas --query "[0].value" -o tsv)
+
+kubectl create secret generic azure-secret --from-literal=azurestorageaccountname=iesnas --from-literal=azurestorageaccountkey=$STORAGE_KEY
+```
+
+
+
 ## 1. Get storage account key
 ```
 # Get storage account key
