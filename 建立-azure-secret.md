@@ -35,11 +35,11 @@ kubectl create secret generic azure-secret
 ```
 kubectl create secret generic azure-secret --from-literal=azurestorageaccountname=$AKS_PERS_STORAGE_ACCOUNT_NAME --from-literal=azurestorageaccountkey=$STORAGE_KEY
 ```
-* $AKS_PERS_STORAGE_ACCOUNT_NAME
+* $AKS_PERS_STORAGE_ACCOUNT_NAME  (後面接隨機變數)
 ```
 AKS_PERS_STORAGE_ACCOUNT_NAME=mystorageaccount$RANDOM
 
-AKS_PERS_STORAGE_ACCOUNT_NAME=iesnas
+AKS_PERS_STORAGE_ACCOUNT_NAME=iesnas$RANDOM
 
 ```
 
