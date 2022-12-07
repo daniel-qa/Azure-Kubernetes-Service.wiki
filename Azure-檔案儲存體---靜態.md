@@ -8,6 +8,7 @@ nodeStageSecretRef:
       name: azure-secret
       namespace: default
 ```
+* [建立 azure secret](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E5%BB%BA%E7%AB%8B-azure-secret)
 
 ## 創建靜態  PVC -> 檔案共用  
 
