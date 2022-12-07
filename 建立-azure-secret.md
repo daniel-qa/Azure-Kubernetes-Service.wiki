@@ -37,6 +37,7 @@ kubectl create secret generic azure-secret --from-literal=azurestorageaccountnam
 ```
 * $AKS_PERS_STORAGE_ACCOUNT_NAME
 ```
+AKS_PERS_STORAGE_ACCOUNT_NAME=mystorageaccount$RANDOM
 ```
 
 * 使用命令檢查密鑰是否創建
