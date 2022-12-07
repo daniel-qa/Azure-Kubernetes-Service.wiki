@@ -17,11 +17,11 @@ STORAGE_KEY=$(az storage account keys list
   --account-name iesnas --query "[0].value" -o tsv)
 ```
 
-* $AKS_PERS_STORAGE_ACCOUNT_NAME  (後面接隨機變數)
+* $AKS_PERS_STORAGE_ACCOUNT_NAME  
 ```
-AKS_PERS_STORAGE_ACCOUNT_NAME=mystorageaccount$RANDOM
+AKS_PERS_STORAGE_ACCOUNT_NAME=mystorageaccount
 
-AKS_PERS_STORAGE_ACCOUNT_NAME=iesnas$RANDOM
+AKS_PERS_STORAGE_ACCOUNT_NAME=iesnas
 
 ```
 ## 2. 建立 Kubernetes 祕密
