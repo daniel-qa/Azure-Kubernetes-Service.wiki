@@ -38,12 +38,9 @@ kubectl create secret generic azure-secret
 ```
 
 
-
-
 ```
-kubectl create secret generic azure-secret --from-literal=azurestorageaccountname=$AKS_PERS_STORAGE_ACCOUNT_NAME --from-literal=azurestorageaccountkey=$STORAGE_KEY
+kubectl create secret generic azure-secret --from-literal=azurestorageaccountname=iesnas --from-literal=azurestorageaccountkey=$STORAGE_KEY
 ```
-
 
 * 使用命令檢查密鑰是否創建
 ```
