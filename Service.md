@@ -1,4 +1,4 @@
-https://kubernetes.io/zh-cn/docs/concepts/services-networking/connect-applications-service/
+https://kubernetes.io/zh-cn/docs/tutorials/services/connect-applications-service/
 
 # Multip port
 
