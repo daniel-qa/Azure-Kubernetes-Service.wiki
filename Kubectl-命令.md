@@ -1,3 +1,4 @@
+[在 Linux 系统中安装并设置 kubectl](https://kubernetes.io/zh-cn/docs/tasks/tools/install-kubectl-linux/)
 # Basic Commands
 * 拷貝檔案
 > 要注意，pod預設路徑為 workdir, 只能拷貝檔案
