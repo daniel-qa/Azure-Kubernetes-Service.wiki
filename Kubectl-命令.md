@@ -8,7 +8,7 @@ kubectl cp  laravel-7c56d657f7-zg467:.env /opt/tmp/.env
 ```
 * 查詢 POD
 ```
-kubectl get deployment laravel -o wide
+kubectl get deploy laravel -o wide
 
 kubectl describe pod busybox
 
