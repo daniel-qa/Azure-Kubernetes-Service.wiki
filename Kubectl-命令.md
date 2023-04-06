@@ -8,8 +8,12 @@ kubectl cp  laravel-7c56d657f7-zg467:.env /opt/tmp/.env
 ```
 * 查詢 POD
 ```
+kubectl get deployment laravel -o wide
+
 kubectl describe pod busybox
+
 ```
+
 * 刪除 deploymetn 相關資源
 ```
 kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
