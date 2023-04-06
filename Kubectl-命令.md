@@ -35,9 +35,7 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 ```
 kubectl set image deployment/frontend www=image:v2               # 滚动更新 "frontend" Deployment 的 "www" 容器镜像
 
-kubectl set image deployment/larvel larvel=debian_laravel:latest
-
-kubectl set image deployment/laravel laravel=debian_laravel:latest
+kubectl set image deployment/laravel laravel=debian_laravel:latest  #  Deploy , Pod 名稱
 
 kubectl rollout history deployment/laravel   # 查記 rollout 歷史紀錄 
 
