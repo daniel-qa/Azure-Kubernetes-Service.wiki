@@ -19,7 +19,8 @@ openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out serverCert.pem
 
 **必須PEM pass phrase設置，不能留空。設置密碼短語並再次輸入以驗證它。**
 
-下一步運行openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
+
+下一步運行 openssl rsa -in yourExtractedPem.pem -out yourNewKey.key 以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
 
 最後，獲取服務器證書openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -clcerts -nokeys -out <serverCert>.pem。系統將再次提示您輸入一個Import Password，這是用於原始 Key Vault 證書的證書。如上所述，默認情況下這是空的，因此將提示留空並按回車鍵。
 
