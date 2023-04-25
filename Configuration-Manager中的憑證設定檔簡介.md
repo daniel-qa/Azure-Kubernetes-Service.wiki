@@ -4,8 +4,11 @@ https://azureossd.github.io/2022/04/16/SSL-TLS-certificates-for-Apache-and-NGINX
 
 運行以下命令以提取證書：
 
-openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -nocerts -out <yourExtractedPem>.pem
+openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out yourExtractedPem.pem
 
+```
+openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out server.pem
+```
 
 ***
 
