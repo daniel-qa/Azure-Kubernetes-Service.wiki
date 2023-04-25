@@ -10,6 +10,11 @@ openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out yourExtractedPem
 openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out server.pem
 ```
 
+openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件
+```
+openssl rsa -in <yourExtractedPem>.pem -out server.key以獲取.key文件
+```
+
 ***
 
 https://learn.microsoft.com/zh-tw/mem/configmgr/protect/deploy-use/introduction-to-certificate-profiles
