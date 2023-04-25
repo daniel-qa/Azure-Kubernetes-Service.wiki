@@ -1,12 +1,13 @@
 https://azureossd.github.io/2022/04/16/SSL-TLS-certificates-for-Apache-and-NGINX-on-Azure-VMs/
 
+* 從 .pfx 提取密鑰 (.key) 和證書 (.pem) - *NIX 終端
 
 運行以下命令以提取證書：
 
 openssl pkcs12 -in <yourDownloadedKeyVaultCert>.pfx -nocerts -out <yourExtractedPem>.pem
 
 
-
+***
 
 https://learn.microsoft.com/zh-tw/mem/configmgr/protect/deploy-use/introduction-to-certificate-profiles
 
