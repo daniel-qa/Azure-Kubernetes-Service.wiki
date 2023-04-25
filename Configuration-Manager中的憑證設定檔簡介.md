@@ -24,9 +24,10 @@ openssl rsa -in <yourExtractedPem>.pem -out <yourNewKey>.key以獲取.key文件
 openssl rsa -in <yourExtractedPem>.pem -out server.key
 ```
 * Nginx 設置
+
 ```
-ssl_certificate /etc/ssl/certs/<serverCert>.pem;
-ssl_certificate_key /etc/ssl/private/<yourKey>.key;
+ssl_certificate /etc/ssl/certs/server.pem;
+ssl_certificate_key /etc/ssl/server.key;
 ```
 
 
