@@ -7,7 +7,7 @@ https://azureossd.github.io/2022/04/16/SSL-TLS-certificates-for-Apache-and-NGINX
 openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out yourExtractedPem.pem
 
 ```
-openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out server.pem
+openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out serverCert.pem
 ```
 系統將提示您輸入導入密碼和 PEM 密碼短語。
 ```
@@ -26,7 +26,7 @@ openssl rsa -in <yourExtractedPem>.pem -out server.key
 * Nginx 設置
 
 ```
-ssl_certificate /etc/ssl/server.pem;
+ssl_certificate /etc/ssl/serverCert.pem;
 ssl_certificate_key /etc/ssl/server.key;
 ```
 
