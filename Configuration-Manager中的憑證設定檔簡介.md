@@ -7,7 +7,7 @@ https://azureossd.github.io/2022/04/16/SSL-TLS-certificates-for-Apache-and-NGINX
 openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out yourExtractedPem.pem
 
 ```
-openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out serverCert.pem
+openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out ExtractedPem.pem
 ```
 系統將提示您輸入導入密碼和 PEM 密碼短語。
 ```
