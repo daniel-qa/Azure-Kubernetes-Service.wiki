@@ -24,7 +24,7 @@ openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out serverCert.pem
 
 最後，獲取服務器證書
 ```
-openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -clcerts -nokeys -out serverCert.pem。
+openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -clcerts -nokeys -out serverCert.pem
 ```
 系統將再次提示您輸入一個Import Password，這是用於原始 Key Vault 
 證書的證書。如上所述，默認情況下這是空的，因此將提示留空並按回車鍵。
