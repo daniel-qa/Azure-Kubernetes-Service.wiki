@@ -73,7 +73,7 @@ az acr list -o table
 
 * 查詢 Image
 ```
-az acr repository list -n MyRegistry
+az acr repository list -n sokclusterregistry
 
 ```
 
