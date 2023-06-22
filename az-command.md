@@ -74,9 +74,7 @@ az acr list -o table
 * 查詢 Image
 ```
 az acr repository list -n sokclusterregistry
-
 ```
-
 
 * 測試 push image 
 ```
