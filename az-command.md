@@ -70,6 +70,14 @@ az acr login -n sokclusterregistry
 ```
 az acr list -o table
 ```
+
+* 查詢 Image
+```
+az acr repository list -n MyRegistry
+
+```
+
+
 * 測試 push image 
 ```
 docker pull mcr.microsoft.com/hello-world
