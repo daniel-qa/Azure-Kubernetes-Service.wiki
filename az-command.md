@@ -75,7 +75,7 @@ az acr list -o table
 ```
 az acr repository list -n sokclusterregistry
 
-az acr repository show -n MyRegistry --repository sokcloud_debian_laravel
+az acr repository show -n sokclusterregistry--repository sokcloud_debian_laravel
 ```
 
 * 測試 push image 
