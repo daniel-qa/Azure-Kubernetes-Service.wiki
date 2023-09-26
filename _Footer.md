@@ -4,7 +4,7 @@
 
 > * [更新資源](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/Kubectl-%E5%91%BD%E4%BB%A4#%E6%9B%B4%E6%96%B0%E8%B3%87%E6%BA%90)
 
-> * [節點和節點集區](https://github.com/daniel-qa/Azure-Kubernetes-Service/wiki/%E7%AF%80%E9%BB%9E%E5%92%8C%E7%AF%80%E9%BB%9E%E9%9B%86%E5%8D%80)
+> * [節點和節點集區](https://learn.microsoft.com/zh-tw/azure/aks/concepts-clusters-workloads#nodes-and-node-pools)
 
 ### 網路
 * [Azure Kubernetes Service (AKS) 中的網路概念](https://learn.microsoft.com/zh-tw/azure/aks/concepts-network)
