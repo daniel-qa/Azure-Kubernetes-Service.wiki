@@ -31,6 +31,8 @@ kubectl delete -f .\aspnetapp-deployment.yml  # 將部署與服務刪除.
 
 ## [更新資源](https://kubernetes.io/zh-cn/docs/reference/kubectl/cheatsheet/#updating-resources)
 
+> 用 set image 失效時，把 image 名稱改成不同的名稱，再指定，就可成功更新鏡像
+
 ### kubectl rollout
 ```
 kubectl set image deployment/frontend www=image:v2               # 滚动更新 "frontend" Deployment 的 "www" 容器镜像
