@@ -41,7 +41,16 @@ kubectl rollout history deployment/laravel   # 查記 rollout 歷史紀錄
 
 kubectl rollout undo deployment/laravel    # 回滚到上次部署版本
 
+
+# 用 kubectl describe 查看 deploy 和 pod 的  image  是否已經更新
+
+kubectl describe deploy laravel
+
+kubectl describe pod laravel
+
 ``` 
+
+
 
 
 https://kubernetes.io/docs/reference/kubectl/cheatsheet/
