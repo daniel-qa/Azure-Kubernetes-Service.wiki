@@ -8,6 +8,7 @@
 3. openssl pkcs12 -in server.pfx -clcerts -nokeys -out serverCert.pem
 ```
 
+* 操作指令說明
 ```
  pfx, Azure導出pfx 預設沒有密碼
 
