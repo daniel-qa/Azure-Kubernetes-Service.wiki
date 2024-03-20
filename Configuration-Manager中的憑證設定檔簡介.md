@@ -33,7 +33,7 @@
     ssl_certificate /etc/nginx/sites-available/serverCert.pem;
     ssl_certificate_key /etc/nginx/sites-available/server.key;
 ```
-* 說明
+## pfx,pem,key 說明
 
 ```
 PFX（也称为 PKCS＃12）：
