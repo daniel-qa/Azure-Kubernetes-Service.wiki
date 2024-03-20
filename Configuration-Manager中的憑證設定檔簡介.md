@@ -1,14 +1,14 @@
 
 ## 用 openssl 將 pfx 憑證轉換 pem 和 key 
 
+* 操作指令
 ```
-
 1. openssl pkcs12 -in server.pfx -nocerts -out ExtractedPem.pem
 2. openssl rsa -in ExtractedPem.pem -out server.key
 3. openssl pkcs12 -in server.pfx -clcerts -nokeys -out serverCert.pem
+```
 
-
-
+```
  pfx, Azure導出pfx 預設沒有密碼
 
  在 1.中， Enter Import Password:  不需設置
