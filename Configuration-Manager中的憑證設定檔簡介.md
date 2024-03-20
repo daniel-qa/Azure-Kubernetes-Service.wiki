@@ -12,8 +12,8 @@
 ```
  pfx, Azure導出pfx 預設沒有密碼
 
- 在 1.中， Enter Import Password:  不需設置
-         Enter PEM pass phrase:  設置一組密碼，因 pem 不能為空密碼
+ 在 1.中， Enter Import Password:  不需設置密碼
+          Enter PEM pass phrase:   需設置一組密碼，因 pem 不能為空密碼
 
  執行完 2,3 後，應會產生四個檔案
 
