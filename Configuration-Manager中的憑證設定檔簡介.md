@@ -15,6 +15,8 @@
  在 1.中， Enter Import Password:  不需設置密碼
           Enter PEM pass phrase:   需設置一組密碼，因 pem 不能為空密碼
 
+ 在 2.中，使用 剛才設置的 PEM pass phrase,來產生 key
+
  執行完 2,3 後，應會產生四個檔案
 
 <yourDownloadedKeyVaultCert>.pfx（原始 Key Vault 證書）
@@ -72,7 +74,7 @@ openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out ExtractedPem.pem
 ```
 最初從 Azure 下載證書時，導入密碼默認為空，如此處所示[。](https://docs.microsoft.com/en-us/azure/app-service/configure-ssl-certificate?tabs=apex%2Cportal#export-certificate)
 
-**必須PEM pass phrase設置，不能留空。設置密碼短語並再次輸入以驗證它。**
+**必須 PEM pass phrase 設置，不能留空。設置密碼短語並再次輸入以驗證它。**
 
 
 下一步運行 **openssl rsa -in yourExtractedPem.pem -out yourNewKey.key** 以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
