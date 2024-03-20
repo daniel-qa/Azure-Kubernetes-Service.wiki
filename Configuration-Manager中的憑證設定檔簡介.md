@@ -22,6 +22,10 @@ openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -nocerts -out ExtractedPem.pem
 
 下一步運行 **openssl rsa -in yourExtractedPem.pem -out yourNewKey.key** 以獲取.key文件。系統將再次提示您pass phrase應該與步驟 2 中設置的相同。
 
+```
+openssl rsa -in yourExtractedPem.pem -out yourNewKey.key
+```
+
 最後，獲取服務器證書
 ```
 openssl pkcs12 -in yourDownloadedKeyVaultCert.pfx -clcerts -nokeys -out serverCert.pem
