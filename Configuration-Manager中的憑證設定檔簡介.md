@@ -26,7 +26,6 @@
 <yourNewKey>.key（我們解密.key自<yourExtractedPem>.pem）
 
 <serverCert>.pem（我們從中提取的證書<yourDownloadedKeyVaultCert>.pfx） 
-
 ```
 ##  Nginx 設置 ssl 憑證
 ```
